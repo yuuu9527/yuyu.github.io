@@ -59,6 +59,61 @@ Description: 满血120赫兹、qq172942805
 Name: MotionX
 Author: 半生年华
 
+Package: com.wkk.keyboardcatx
+Architecture: iphoneos-arm64
+Version: 1.0-5
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64.deb
+Size: 182204
+MD5sum: 697abab057a633d01b3097ba71d57029
+SHA1: 7f9ec79edda4a470d583d22e8add59ae52710cff
+SHA256: 9140cc9200b9b6ecfe5be76df26231074d85511b6ecf0180496d08b32b4d542d
+SHA512: f790df5d177ed8c6af98fe2c326c310e25c298dc6547b92ec787eed6f34fdc052d51b996e46eefe1c6c052d52a5b6ca3e03987fd73b89910ee861bc01ff478c6
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Name: 键盘小猫
+Author: wkk
+icon: https://huayuarc.github.io/icon/keyboardcatx.png
+
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64
+Version: 1.2-2end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 604
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64.deb
+Size: 76628
+MD5sum: 5fc702d400658d0817e39aaf164366c5
+SHA1: 8ec2a9be3a61782175296eddcf8bdb7d2c09987e
+SHA256: ab461a3efd54dee23941927ef16c5243cb6fce20963163d38bd22fce73de0b97
+SHA512: cffde3c85980123dd1a548d6bdfbcdb3e41d5f2bfa9ba022831ca7422eda4837591d0d6a0eecccfc21bb374e16da52acba0a2bcea643d29f5664fbdb98f1f1a7
+Description: 键盘调整。
+Name: KeyboardX
+Author: wkk
+icon: https://huayuarc.github.io/icon/keyboardx.png
+
+Package: com.wkk.smoffice17
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 76
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.wkk.moderncaret.animation, com.wkk.dynamiccaret.kvc, com.wkk.dynamiccaret.getter
+Filename: debs/com.wkk.smoffice17_1.0-1_iphoneos-arm64e.deb
+Size: 9224
+MD5sum: dd84928085fbb846f8a97dd502df920f
+SHA1: f21d186cd1602907837db2936489f99bd2e64ca8
+SHA256: 829d254e1d20918c233069863e1846c7a37ec416a9d50d23d777bf3c269ac6dd
+SHA512: 4715538103fd3abb90017c1d8e961b9045964aa6c22215a9aaac872bf860ea5434e08968cd04c26f0e8e9ec1bd5ba11e32650fb0ed1618ec23db7dad3b847330
+Description: 丝滑光标，去掉下划线。
+Name: Smoffice for 丝滑光标
+Author: wkk
+icon: https://huayuarc.github.io/icon/smoffice17.jpg
+
 Package: com.wkk.copylogx
 Architecture: iphoneos-arm64e
 Version: 1.1-9
