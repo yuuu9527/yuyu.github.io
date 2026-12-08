@@ -1,3 +1,41 @@
+Package: com.yechen.ccplayer
+Architecture: iphoneos-arm64e
+Version: 1.7.599
+Section: Tweaks
+Maintainer: 夜辰
+Installed-Size: 2048
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/中心播放器.deb
+Size: 9244360
+MD5sum: 91c134dce15b21f1f4f3abb5223ea2be
+SHA1: 9fe1d0da9edd2884873e314144b005e05b25c658
+SHA256: 44bf15b28c6dd7f781d2e1bfa7fe15d486d744a2c6e57a6e5aa41257a012c34d
+SHA512: 6a30c826b912f2d304ce726d5fe6f1bd4557876df1e61cbf121e0719bfadf7af1138ecd60ab0f5cd04b949a7f90c2f8813d71ef7d83d09a8fc2170802a8bdd68
+Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
+Name: cc播放器
+Author: 夜辰
+
+Package: com.Axs.glasssuitex
+Architecture: iphoneos-arm64e
+Version: 2.0-9
+Section: Tweaks
+Maintainer: 陈庆
+Installed-Size: 7700
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/液态插件.deb
+Size: 6468690
+MD5sum: 6bb84fff081319c6d750bc2ec58c1b22
+SHA1: 6d5a1faa22f080d61832e83a88e92766d86c5d74
+SHA256: bf28762ee3ceef0db0bab55525da948c847e52eb3578e09c02d9944d978aab06
+SHA512: 34802fa463e6cbf3341bcd054c73290369d809b109793016d48ee82b9f1359f8b97515bccee9ba6539b3281155ade751873be73ff022cfc68ae61df2088b82c6
+Description: Chen Qingge's Jigou plugin, no matter what junk it is, dares to sell it for 588 yuan? ?
+Name: GlasscapeX
+Author: 陈庆
+Icon: https://axs66.github.io/pro/icon/glasssuitex.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
+
 Package: com.wkk.kunicondance
 Architecture: iphoneos-arm64e
 Version: 1.0-1
@@ -17,4 +55,25 @@ Name: KunIconDance
 Author: 🐶陈庆
 Icon: https://axs66.github.io/pro/icon/kunicondance.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: dylv.liquidass
+Architecture: iphoneos-arm64e
+Version: 0.1.2t+r2
+Section: Tweaks
+Maintainer: dylv
+Installed-Size: 11904
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 26.0), preferenceloader, com.opa334.libsandy (>= 1.1.6)
+Conflicts: dylv.blurless, com.ngkhoi.liquidass27
+Replaces: dylv.blurless, com.ngkhoi.liquidass27
+Filename: debs/越南佬液态.deb
+Size: 11535906
+MD5sum: bd77b2a5de9c5408bb647ac653aac9e0
+SHA1: 190c0180047aede2b7c87e3f832f27481c870484
+SHA256: d186711ed03e1bd9277b831910ea315250c1d0e227efc18e10db6bc9460b0897
+SHA512: 871bb55addae6c10e6f7847764b81c7068f075a80ec35f94538d0182cf971f938c17b2bc54e4c1d3f12c82c8576e5111e2e01a8e0229de07d37d61f1fdb06d7f
+Description: next level diarrhea
+Name: Liquid (Gl)ass
+Author: dylv
+Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
 
