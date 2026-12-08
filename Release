@@ -1,0 +1,16 @@
+Origin: 鱼鱼
+Label: 鱼鱼
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: 鱼鱼
+Support: https://yuuu9527.github.io/yuyu.github.io/
+Icon: https://yuuu9527.github.io/yuyu.github.io/CydiaIcon.png
+MD5Sum:
+ d5071e5b86e559acab0face47b90ca47  779 Packages
+ acdd8522e9b0271ada2bd2b0cbe33a40  588 Packages.gz
+SHA256:
+ 9e176b60fddfa42a11459ddfbd303b138f0da9a1cf0f1669afa40e9b5240b4b9  779 Packages
+ 136a99ad6def7cde031d11a920e67552bdb27878bc9da1b9e924623bd900a441  588 Packages.gz

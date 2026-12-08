@@ -1,0 +1,20 @@
+Package: com.wkk.kunicondance
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Section: Tweaks
+Maintainer: 🐶陈庆
+Installed-Size: 352
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/爱坤跳舞.deb
+Size: 88984
+MD5sum: fafddfa45aa11739fd9160c365f48358
+SHA1: 3781a1d7fc0930b439e2250d2cb03e621b8da0cf
+SHA256: d84c628710e7e0d336066f8beafbe14ceecb192ce66c7611a273e888628f7689
+SHA512: f2c97b88cb10659153e1b3ad28063cfdf7ddcb9877726380934076408cd34d7f0fb2e9328675d8e0f7e91a7432379d0108a6c99086ebc6e723d3eb90a0b89bfa
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Name: KunIconDance
+Author: 🐶陈庆
+Icon: https://axs66.github.io/pro/icon/kunicondance.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
