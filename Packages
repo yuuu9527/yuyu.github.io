@@ -16,6 +16,24 @@ Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
 Name: cc播放器
 Author: 夜辰
 
+Package: com.hang.squidgesturepro-ios17fix
+Architecture: iphoneos-arm64e
+Version: 1.0.10
+Section: Tweaks
+Maintainer: 航
+Installed-Size: 92
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
+Filename: debs/手势补丁-ios17.deb
+Size: 11384
+MD5sum: 714a997bb37f8e6321132cdbd29d49a3
+SHA1: 4c670045ceda3b814a6693c13129e349a43dd5ab
+SHA256: 83007a6abe2b5f286d55a09fa05902274baa223355ebff6f8d4e8930396428ed
+SHA512: 4d1a5dd6a26c069617f924288f2d22631b6723aa1ff80b91cab852b4416f81add145e39c9c2a769470cbf51edd6dbca20491d0880418323b311ac955a71084bf
+Description: 修复 SquidGesturePro 在 iOS 17 启动快捷指令时导致的安全模式。
+Name: 乌贼手势 iOS 17 补丁
+Author: 航
+icon: https://huayuarc.github.io/icon/squidgesturepro.jpg
+
 Package: com.wkk.lyricislandx
 Architecture: iphoneos-arm64e
 Version: 1.0-4
