@@ -16,6 +16,26 @@ Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
 Name: cc播放器
 Author: 夜辰
 
+Package: com.wkk.lyricislandx
+Architecture: iphoneos-arm64e
+Version: 1.0-4
+Section: Tweaks
+Maintainer: 🐶陈庆
+Installed-Size: 548
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/歌词上岛.deb
+Size: 96820
+MD5sum: a2fa8115c2edd49a15587ba25d10f923
+SHA1: 2e2c0521613892e2603fcca769e85f32551a3522
+SHA256: 866797bd171bb7c446ba8950557c64b54e94bbb317a5e2b23e5112172dff718e
+SHA512: 2032f0ba5041729cf9d48c22fab72f33da76fa838613217302308a4ae5fc9cb48297962a8e27ed870ce0524b4ac16399784396cdf39f5671b4fbc88d15e817e0
+Description: 歌词上岛，精致细节。
+Name: LyricIslandX
+Author: 🐶陈庆
+Icon: https://axs66.github.io/pro/icon/lyricislandx.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
 Package: com.Axs.glasssuitex
 Architecture: iphoneos-arm64e
 Version: 2.0-9
@@ -54,6 +74,46 @@ Description: 爱坤跳舞。触发方式：摇晃一下手机。
 Name: KunIconDance
 Author: 🐶陈庆
 Icon: https://axs66.github.io/pro/icon/kunicondance.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.wkk.dialguardx
+Architecture: iphoneos-arm64e
+Version: 1.0-8
+Section: Tweaks
+Maintainer: 🐶陈庆
+Installed-Size: 1668
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Filename: debs/电话录音.deb
+Size: 355954
+MD5sum: b8334124d1d1597e381e5fa7fc9b4715
+SHA1: 69dc60bed6569be43f0937d1506a049b04e54449
+SHA256: fcb9c38c23c22a75c2490c7763e5c7710757dc667827c91a718a864a2ce989aa
+SHA512: 4a26e187bb298bac6a13f6e19878d35aab980a725931707ca93295bdde5618db294e3894afdde82abb1086cf2badad4b4a879b4bc01117f354e6966b094b7e46
+Description: 电话短信拦截与录音。
+Name: DialGuardX
+Author: 🐶陈庆
+Icon: https://axs66.github.io/pro/icon/call.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64e
+Version: 2.0-2
+Section: Tweaks
+Maintainer: 🐶陈庆
+Installed-Size: 2428
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/系统插件.deb
+Size: 1237226
+MD5sum: e2247f6d6c4b3aec8bb5fd965046003e
+SHA1: 25b7d2243259e3e17cc82606cc2e58d46bc5de21
+SHA256: 8e9faa4eb70f201c49bc79dee21ee854ab433f00a85fb968eea38a259a682a0a
+SHA512: df2d2b1a89951143ba9f6d5a023009b70ad66dbcfdcd786254918367ac4860fbeec7abf1173d0155e1daf65ea541f82725b2f2d0348116fca13e09bc3d75d313
+Description: 军刀。
+Name: SystemX
+Author: 🐶陈庆
+Icon: https://axs66.github.io/pro/icon/systembox.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: dylv.liquidass
