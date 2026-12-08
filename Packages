@@ -1,3 +1,64 @@
+Package: com.zegeyoudaoli.liquidass27
+Architecture: iphoneos-arm64e
+Version: 1.0.0-78-clock1
+Section: Tweaks
+Maintainer: dylv&泽哥（极简：local）
+Installed-Size: 2300
+Depends: ellekit, firmware (>= 14.0), firmware (<< 26.0)
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless
+Filename: debs/26时间独立.deb
+Size: 536584
+MD5sum: 7ca8102c92b0450a2dba6225c7ab1a82
+SHA1: f52618fb2a77cb9c736df5e1f5d8c4d776d897f9
+SHA256: 622faff28c25220a4b990d66baf7b28335810f2415b50c9506c70b42aae9a9ff
+SHA512: f32b288128716971ceea0751ff1212062755158a218f0f1e91b3d27c40602332c12bba46b57b5c16669fbdc4cd9f0f17ecd79b8bc96ab99591e821becb36b321
+Description: 只保留锁屏液态时钟（基于官方 1.0.0-78 裁剪的极简包）。
+  保留：锁屏时钟渲染链（SpringBoard 时钟 hook + backboardd Metal 液态合成）
+  与时钟数字可变字体。
+  移除：设置面板（PreferenceBundle 可执行/图标/10 种语言/本地化）、
+  LiquidAssSettings 注入模块、LiquidAssRWB 小组件与横幅模块、
+  更新日志、depiction 图、头文件、PreferenceLoader 入口。
+  注入范围已收窄到 SpringBoard 单进程 + backboardd。
+  装完默认只开锁屏时钟，其余 21 项功能全部关闭。
+Name: Liquid Clock Only
+Author: dylv&泽哥
+
+Package: com.hx.120
+Architecture: iphoneos-arm64e
+Version: 2.2
+Section: Tweaks
+Maintainer: 半生年华
+Installed-Size: 72
+Depends: mobilesubstrate
+Filename: debs/MotionX120.deb
+Size: 6136
+MD5sum: 051b683bdec5c201ceefae7047f920cc
+SHA1: 6148414bba86ffe4f8aae10d4e5c670e257a9033
+SHA256: 8591523a4dd3201719922002f35a8ba3ee21e3a765eb0a7160d77f2205fb99ae
+SHA512: b2a971b77c2703672a7be77c4b32773852edebbd07417894604f60f44ee609b0ebe3a5128740c4973742c9575e7d2fd7f7d3c7c04dbbae105018aea44ad74496
+Description: 满血120赫兹、qq172942805
+Name: MotionX
+Author: 半生年华
+
+Package: com.wkk.recordeyex
+Architecture: iphoneos-arm64e
+Version: 1.0-5
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 532
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/wkk动画录屏.deb
+Size: 80440
+MD5sum: 04832d09e5aa3bdcf0ef44035d96f258
+SHA1: 1bada91dad2143fc0e3e7876b56aeb20b9a54f74
+SHA256: 3c0e8cf3790d66788014d90ce69af94d6b56f9ce2dc59c2ce5bec69b70438980
+SHA512: 34e79be4cbe0d83e64c75d570e2b1fac5c531f70583ba9dbf2805e3052291310353e85e3995b2b616a5303de15327a4b859767b3e7bbd37039233a90bf080e8c
+Description: 自定义快捷录屏的灵动岛录制指示点。
+Name: RecordEyeX
+Author: wkk
+
 Package: com.yechen.ccplayer
 Architecture: iphoneos-arm64e
 Version: 1.7.599
@@ -15,6 +76,25 @@ SHA512: 6a30c826b912f2d304ce726d5fe6f1bd4557876df1e61cbf121e0719bfadf7af1138ecd6
 Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
 Name: cc播放器
 Author: 夜辰
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64e
+Version: 1.4-7.1
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 1572
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/小军刀自用版本.deb
+Size: 292280
+MD5sum: 73e341a1680829aa52433d12b0473120
+SHA1: f520d221266f4e5f7f2dc1b40c0d324db3bc2347
+SHA256: defb576250d802aaad45ea082737086a1b97946929c7b832491df1e774823ebd
+SHA512: 97f475e99cf7fe7d0951d84ed2c99d336a6aaed9cd63fe5ef29bc8ce60ea21ead1724027bd49978014530afed2afe5eb22f2ecaf27d13695da129188ebdb738d
+Description: cool
+Name: SystemX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
 Package: com.hang.squidgesturepro-ios17fix
 Architecture: iphoneos-arm64e
@@ -154,4 +234,70 @@ Description: next level diarrhea
 Name: Liquid (Gl)ass
 Author: dylv
 Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
+
+Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64e
+Version: 6.6.6-3
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 11100
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: debs/键盘侠6.6.6-3.deb
+Size: 2812288
+MD5sum: ca14c1e720358597e634ef3507b327de
+SHA1: f199bc5abbc73677d1d049da9a5414646ccdc0d6
+SHA256: 4760db713f0d7920df143d435bf8631616f0c67b5523971ec0bdf64850ed1f5e
+SHA512: 5d661f8d41560bfcd9786966aff6765525b037029cfb98e6beffe549a456d4b205f8e8e094dc7a416150c26394c8fdbbed8d25c4dbeb466de32467fe33ded5bd
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠 (roothide)
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+
+Package: com.bvn.squidgesturepro.rl
+Architecture: iphoneos-arm64e
+Version: 2.7.6K
+Section: Tweaks
+Maintainer: SquidForce, Backup
+Installed-Size: 6620
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0), com.bvn.squidforcecrack.rl
+Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
+Filename: debs/鱿鱼手势.deb
+Size: 1742728
+MD5sum: 43e782c229ff0e8d962c2d2a0832fa9d
+SHA1: c50fe64e36912dcc50617055adc3adac8eb84a84
+SHA256: b1c6891e2c8417a88eb78fc277b6f580f289beb07f84ca2bae1c73d881efaade
+SHA512: 273e9d82af98c73ca6989c762cd960f39a7fe8a1d1e29606641f256b14d0b765798fc7992b8c0bd26209700654669dccfae0df6d326259fdef75278a5da421f1
+Description: 一款手势增强插件。专业版支持将多项操作聚合到同一个手势，并以面板形式展示；后续还会支持动作流。
+ * A gesture tweak. Pro version supports centralizing multiple actions into a single gesture, displayed as a panel. Action flows will be supported in the future.
+ * 触发方式 / Trigger method
+ * 底部边缘手势：逻辑和系统应用切换手势一致，根据滑动距离触发不同操作。
+ * Bottom edge gesture: same as system app switcher gesture, trigger different actions based on swipe distance.
+ * 状态栏手势：单击、双击、长按、左滑、右滑。
+ * Status bar gestures: single click, double click, long press, swipe left, swipe right.
+Name: SquidGesturePro
+Author: SquidForce, Backup
+icon: https://huayuarc.github.io/icon/SquidGesture@2x.png
+
+Package: com.bvn.squidextender.rl
+Architecture: iphoneos-arm64e
+Version: 3.7.4K
+Section: Tweaks
+Maintainer: SquidForce, Backup
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy, com.bvn.squidforcecrack.rl
+Conflicts: com.squidforce.squidextender,cn.octoforce.squidextender
+Filename: debs/鱿鱼键盘.deb
+Size: 2569600
+MD5sum: 6f5a37461d9a3b1ca9b233c8f7ee6602
+SHA1: e399fd54841967e765a718fde5ace7017fe33e55
+SHA256: 6db9d60ccdd66e732693522fd2972a1d48d07923f30777e8733024893c3f85f6
+SHA512: bd8930a5635dab09a531acb15c10490a911d75fbbb52664aeb9634463042e9e4d1f2040a40d9be8b79814c656c4f1fcab5d8fd7b91ae5633e433a5bb178ed2e5
+Description: An immersive, highly customizable interface and functionality with extended keyboard tweak. It will bring a toolbar to your keyboard.
+ * 沉浸式、高度可自定义的键盘增强插件，会在键盘上方增加工具栏。
+Name: SquidExtender VH
+Author: SquidForce, Backup
+icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
 
