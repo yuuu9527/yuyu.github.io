@@ -9,8 +9,8 @@ Description: 鱼鱼
 Support: https://yuuu9527.github.io/yuyu.github.io/
 Icon: https://yuuu9527.github.io/yuyu.github.io/CydiaIcon.png
 MD5Sum:
- bb9a598796600dff7c5aca83bcf539c7  29166 Packages
- 0d583029d3a97998c6b7fd36fa2b890e  12663 Packages.gz
+ 012c9050ca1c6c813278cb56bf557090  28502 Packages
+ 1e8899a9301d124cc57ed90175edb7e3  12430 Packages.gz
 SHA256:
- 8b8ff21096a92c3b8c985c11de46133e441a5cdee10f17bd46424d8ead7eea29  29166 Packages
- 0936092f5f4b6440776a0381f638deb467253367826f011d61e2cfa5e6c89136  12663 Packages.gz
+ bde435010ef4b202c50416a78c3f75aa4b03df5cae6743bbadc303821b595061  28502 Packages
+ c682573874c02903eaf92dd5e36273a0d691be217a88ad8bb295f5faa387a0fa  12430 Packages.gz
