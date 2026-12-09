@@ -556,7 +556,7 @@ SHA1: b3748ef89875f4133566c006e167db354ff3fdd2
 SHA256: 6db900cfce46272787fc8d67e00a559de9bb18258957bc6fc647673927b9cbdb
 SHA512: 494e7e6212952bedcbff357ef30a66e476dceaaf58628feacf5a44456e2171bebf71a81e72c02e73a97616fea2caab8a92eccc03eb88300be4e1cac2d1f345e2
 Section: 自用
-Description: Corner-swipe app chooser calling Panoramic pairing URL
+Description: 快捷分屏面板
 Name: Nexus X
 Author: 鱼教兽
 
