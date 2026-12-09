@@ -213,6 +213,24 @@ Name: LibGcUniversal
 Author: MrGcGamer
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.onestepx
+Architecture: iphoneos-arm64
+Version: 1.2-3
+Maintainer: wkk
+Installed-Size: 968
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.wkk.onestepx_1.2-3_iphoneos-arm64.deb
+Size: 159564
+MD5sum: cd5a75e54a2c3429992d0bf52ac7fc97
+SHA1: decca7eb7a458d59f7c131016241ca15b871563d
+SHA256: 9ff0bcc8c9d089287d871776d8eabe3e2f7c2d60ed88e8fcac7aaa74d5109596
+SHA512: b0d0d46ab2abf34d8246d603f09d9199a712d061c28223eb22bf76dcc76b7524a71d451abac180c2ce295f4bf6fd43b7f12223622db27a992be8b215abf724fb
+Section: Tweaks
+Description: cool
+Name: OneStepX
+Author: wkk
+icon: https://huayuarc.github.io/icon/onestepx.png
+
 Package: com.wkk.smoffice17
 Architecture: iphoneos-arm64e
 Version: 1.0-1
@@ -231,6 +249,24 @@ Description: 丝滑光标，去掉下划线。
 Name: Smoffice for 丝滑光标
 Author: wkk
 icon: https://huayuarc.github.io/icon/smoffice17.jpg
+
+Package: com.yaowell.cellbell
+Architecture: iphoneos-arm64
+Version: 1.1
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.yaowell.cellbell_1.1_iphoneos-arm64.deb
+Size: 7920
+MD5sum: 70595b3a0a6fb15fd38e9876f4af11b9
+SHA1: 35f3e9392144cac282986691d19327772487d613
+SHA256: e12944599d9373f1a3bb81a06cff2679b65fe3a50bad8eed235a630b9de87720
+SHA512: dce5e58282b7d7cef99edfef9d50440844f3347f3c2f70f7edbf3579dbfb5e498eed1d7ca3b90050cc2615fd25b5bf23574d8434cd31066588dbdad430f91066
+Section: Tweaks
+Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
+Name: CellBell
+Author: yaowell & 半生年华
+icon: https://huayuarc.github.io/icon/cellbell.jpg
 
 Package: com.wkk.copylogx
 Architecture: iphoneos-arm64e
