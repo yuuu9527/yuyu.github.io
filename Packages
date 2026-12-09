@@ -360,25 +360,6 @@ Description: 灵动岛背景？
 Name: DynamicFX
 Author: 冰蓝
 
-Package: com.wkk.systembox
-Architecture: iphoneos-arm64e
-Version: 1.4-7.1
-Maintainer: wkk
-Installed-Size: 1572
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/小军刀自用版本.deb
-Size: 292280
-MD5sum: 73e341a1680829aa52433d12b0473120
-SHA1: f520d221266f4e5f7f2dc1b40c0d324db3bc2347
-SHA256: defb576250d802aaad45ea082737086a1b97946929c7b832491df1e774823ebd
-SHA512: 97f475e99cf7fe7d0951d84ed2c99d336a6aaed9cd63fe5ef29bc8ce60ea21ead1724027bd49978014530afed2afe5eb22f2ecaf27d13695da129188ebdb738d
-Section: Tweaks
-Description: cool
-Name: SystemX
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
-
 Package: com.hang.squidgesturepro-ios17fix
 Architecture: iphoneos-arm64e
 Version: 1.0.10
@@ -475,6 +456,26 @@ Description: 电话短信拦截与录音。
 Name: DialGuardX
 Author: 🐶陈庆
 Icon: https://axs66.github.io/pro/icon/call.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64e
+Version: 2.0-2
+Maintainer: 🐶陈庆
+Installed-Size: 2428
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/系统插件.deb
+Size: 1237226
+MD5sum: e2247f6d6c4b3aec8bb5fd965046003e
+SHA1: 25b7d2243259e3e17cc82606cc2e58d46bc5de21
+SHA256: 8e9faa4eb70f201c49bc79dee21ee854ab433f00a85fb968eea38a259a682a0a
+SHA512: df2d2b1a89951143ba9f6d5a023009b70ad66dbcfdcd786254918367ac4860fbeec7abf1173d0155e1daf65ea541f82725b2f2d0348116fca13e09bc3d75d313
+Section: Tweaks
+Description: 军刀。
+Name: SystemX
+Author: 🐶陈庆
+Icon: https://axs66.github.io/pro/icon/systembox.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: dylv.liquidass
