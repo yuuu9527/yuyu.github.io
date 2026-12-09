@@ -1,32 +1,9 @@
 {
   "sections": [
     {
-      "name": "Tweaks",
-      "orig": "Tweaks",
-      "pkgs": []
-    },
-    {
       "name": "插件",
       "orig": "",
       "pkgs": []
-    },
-    {
-      "name": "wkk插件",
-      "orig": "",
-      "pkgs": [
-        "com.wkk.glasssuitex",
-        "com.wkk.keyboardcatx",
-        "com.wkk.keyboardx",
-        "com.wkk.onestepx",
-        "com.wkk.smoffice17",
-        "com.wkk.copylogx",
-        "com.wkk.recordeyex",
-        "com.wkk.systembox",
-        "com.wkk.lyricislandx",
-        "com.Axs.glasssuitex",
-        "com.wkk.kunicondance",
-        "com.wkk.dialguardx"
-      ]
     },
     {
       "name": "自用",
