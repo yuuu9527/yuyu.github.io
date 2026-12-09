@@ -98,26 +98,6 @@ Name: insulation
 Author: be-huge & doimty
 icon: https://huayuarc.github.io/icon/Insulation.png
 
-Package: com.doimty.insulation
-Architecture: iphoneos-arm64
-Version: 0.1.43.5
-Maintainer: doimty
-Installed-Size: 920
-Provides: com.be-huge.insulation
-Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.be-huge.insulation
-Replaces: com.be-huge.insulation
-Filename: debs/com.doimty.insulation_0.1.43.5_iphoneos-arm64.deb
-Size: 107020
-MD5sum: dbf6991ab6dc1637e8c27f6dc2dd99e8
-SHA1: b3bca6f2f1bc4e725b9f97e60bee41bb87ed36c1
-SHA256: dd3fbf44cfdf1702c1cdef7b90a06ae02af25dfb92e43e2a8535f5ab31f9dd9a
-SHA512: c4150082b7ba70a6f51d1b9432a4b90e421c7f090277c4d9440a82d339320e178e676d5158f1d14cf417a9af02e377c8d529f92bd03817447f9dc4d78313a69c
-Section: Tweaks
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
-Name: insulation
-Author: be-huge & doimty
-
 Package: com.evgeniy558.controlcenter18
 Architecture: iphoneos-arm64
 Version: 3.0-beta
