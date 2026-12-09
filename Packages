@@ -100,6 +100,24 @@ Name: insulation
 Author: be-huge & doimty
 icon: https://huayuarc.github.io/icon/Insulation.png
 
+Package: com.bvm.wuzeililiang
+Architecture: iphoneos-arm64
+Version: 1.0.1-1
+Maintainer: BVN
+Installed-Size: 328
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.bvm.wuzeililiang_1.0.1-1_iphoneos-arm64.deb
+Size: 38016
+MD5sum: 6447058b15f8e1f6b10afcf3840b54ef
+SHA1: 73f234b0d6f1f372b3d9f43ccb8a50ed3cb78c08
+SHA256: 42f54603f40650d871dd733aa8048a0c7bb9040489a2716fbbb86d2886207ae6
+SHA512: 86b9e3db09e9a4e106af5060ac013f6ee13a64c72cbac5d836dfcf803e576d73a2074d92359a5c65e626e6f22501604094f2987172c1f7496e80fec266806f9f
+Section: Tweaks
+Description: 乌贼三件套通杀插件，内置 DCrack 离线授权（本地生成、绑定设备、无需激活服务器）
+Name: 乌贼本地离线授权
+Author: BVN
+icon: https://huayuarc.github.io/icon/wuzeililiang.jpg
+
 Package: com.evgeniy558.controlcenter18
 Architecture: iphoneos-arm64
 Version: 3.0-beta
