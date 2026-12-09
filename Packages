@@ -195,24 +195,6 @@ Name: LibGcUniversal
 Author: MrGcGamer
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
-Package: com.wkk.keyboardcatx
-Architecture: iphoneos-arm64
-Version: 1.0-5
-Maintainer: wkk
-Installed-Size: 960
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
-Filename: debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64.deb
-Size: 182204
-MD5sum: 697abab057a633d01b3097ba71d57029
-SHA1: 7f9ec79edda4a470d583d22e8add59ae52710cff
-SHA256: 9140cc9200b9b6ecfe5be76df26231074d85511b6ecf0180496d08b32b4d542d
-SHA512: f790df5d177ed8c6af98fe2c326c310e25c298dc6547b92ec787eed6f34fdc052d51b996e46eefe1c6c052d52a5b6ca3e03987fd73b89910ee861bc01ff478c6
-Section: Tweaks
-Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
-Name: 键盘小猫
-Author: wkk
-icon: https://huayuarc.github.io/icon/keyboardcatx.png
-
 Package: com.wkk.smoffice17
 Architecture: iphoneos-arm64e
 Version: 1.0-1
