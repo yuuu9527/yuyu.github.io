@@ -58,26 +58,6 @@ Description: 满血120赫兹、qq172942805
 Name: MotionX
 Author: 半生年华
 
-Package: cn.octoforce.squidextender
-Architecture: iphoneos-arm64
-Version: 3.7.4
-Maintainer: SquidForce, Backup
-Installed-Size: 9988
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
-Conflicts: com.squidforce.squidextender
-Filename: debs/cn.octoforce.squidextender_3.7.4_iphoneos-arm64.deb
-Size: 2285736
-MD5sum: b39c2907df5421bbf05c593921538247
-SHA1: 5166d5c1978b7aeffc6b12c86b7f1b40bd0acfa8
-SHA256: 6badcdbe7dfe726fe6a1af0cbd475b409dc36216a79ca006c00fdc91efd0f03c
-SHA512: 6a5e7ad3767fc9d856e004fef706fb9ddafbb34fbcac5e4e2a6a3d39f6e25eecb93f25a9adfc567af9d0f59ee7fd4240cf34508aea16737d76594c8c30779dbe
-Section: 插件
-Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
-Name: SquidExtender(激活码版)
-Author: SquidForce, Backup
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
-icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
-
 Package: cn.zqbb.stopautolaunchapps
 Architecture: iphoneos-arm64e
 Version: 1.1
