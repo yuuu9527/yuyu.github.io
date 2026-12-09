@@ -545,16 +545,16 @@ icon: https://huayuarc.github.io/icon/SquidGesture@2x.png
 
 Package: com.yu.stagepair
 Architecture: iphoneos-arm64e
-Version: 0.2.11-15
+Version: 0.2.9-13
 Maintainer: 鱼教兽
-Installed-Size: 664
+Installed-Size: 660
 Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy (>= 1.1.6-4)
-Filename: debs/自用面板.deb
-Size: 96112
-MD5sum: eed7351b93936917c24e8adf68b42d8d
-SHA1: 141ec809e573ce571e00c7ed1f1d4b5a9ed12c6a
-SHA256: 7b084967b0211af7b0828ffe3efb3db1298e2c5c001d6b6b418ada63f6d1adb6
-SHA512: 5cb68ee28a5fbc225891ec8d748622f1856e92f30ddd7d6b7a69852dae47b11e0e0af8510674255c1ff7d74fdc2cd702638cec96a358850fa39f782f8f172833
+Filename: debs/com.yu.stagepair_0.2.9-13_iphoneos-arm64e.deb
+Size: 97844
+MD5sum: debf68d19fb6039edd94eaea68d316e1
+SHA1: b3748ef89875f4133566c006e167db354ff3fdd2
+SHA256: 6db900cfce46272787fc8d67e00a559de9bb18258957bc6fc647673927b9cbdb
+SHA512: 494e7e6212952bedcbff357ef30a66e476dceaaf58628feacf5a44456e2171bebf71a81e72c02e73a97616fea2caab8a92eccc03eb88300be4e1cac2d1f345e2
 Section: 自用
 Description: Corner-swipe app chooser calling Panoramic pairing URL
 Name: Nexus X
