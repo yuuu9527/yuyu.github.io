@@ -213,24 +213,6 @@ Name: 键盘小猫
 Author: wkk
 icon: https://huayuarc.github.io/icon/keyboardcatx.png
 
-Package: com.wkk.keyboardx
-Architecture: iphoneos-arm64
-Version: 1.2-2end
-Maintainer: wkk
-Installed-Size: 604
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64.deb
-Size: 76628
-MD5sum: 5fc702d400658d0817e39aaf164366c5
-SHA1: 8ec2a9be3a61782175296eddcf8bdb7d2c09987e
-SHA256: ab461a3efd54dee23941927ef16c5243cb6fce20963163d38bd22fce73de0b97
-SHA512: cffde3c85980123dd1a548d6bdfbcdb3e41d5f2bfa9ba022831ca7422eda4837591d0d6a0eecccfc21bb374e16da52acba0a2bcea643d29f5664fbdb98f1f1a7
-Section: Tweaks
-Description: 键盘调整。
-Name: KeyboardX
-Author: wkk
-icon: https://huayuarc.github.io/icon/keyboardx.png
-
 Package: com.wkk.smoffice17
 Architecture: iphoneos-arm64e
 Version: 1.0-1
