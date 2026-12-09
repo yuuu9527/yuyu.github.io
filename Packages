@@ -1,7 +1,6 @@
 Package: com.zegeyoudaoli.liquidass27
 Architecture: iphoneos-arm64e
 Version: 1.0.0-78-clock1
-Section: Tweaks
 Maintainer: dylv&泽哥（极简：local）
 Installed-Size: 2300
 Depends: ellekit, firmware (>= 14.0), firmware (<< 26.0)
@@ -13,6 +12,7 @@ MD5sum: 7ca8102c92b0450a2dba6225c7ab1a82
 SHA1: f52618fb2a77cb9c736df5e1f5d8c4d776d897f9
 SHA256: 622faff28c25220a4b990d66baf7b28335810f2415b50c9506c70b42aae9a9ff
 SHA512: f32b288128716971ceea0751ff1212062755158a218f0f1e91b3d27c40602332c12bba46b57b5c16669fbdc4cd9f0f17ecd79b8bc96ab99591e821becb36b321
+Section: Tweaks
 Description: 只保留锁屏液态时钟（基于官方 1.0.0-78 裁剪的极简包）。
   保留：锁屏时钟渲染链（SpringBoard 时钟 hook + backboardd Metal 液态合成）
   与时钟数字可变字体。
@@ -27,7 +27,6 @@ Author: dylv&泽哥
 Package: com.wkk.glasssuitex
 Architecture: iphoneos-arm64e
 Version: 1.1-2+settingsfix2
-Section: Tweaks
 Maintainer: wkk
 Installed-Size: 3920
 Pre-Depends: rootless-compat(>= 0.9)
@@ -38,6 +37,7 @@ MD5sum: 72d6716ee1e130c67756aa82b4a0b0cb
 SHA1: 9344dbb1f7971635fcd0878ae09090730edbfc37
 SHA256: 32aa7d680e59acb4210ca37f36e84b1c99611ee9915dfb1fcdf9072f2b3ec7b4
 SHA512: 04bfdef51a9b321412f5b8cf84acda5ef28a81afb5c08724e231bafdadba3891778eddf4e24967604c5c9615dcc23865c976c296c8b363ce5254164328bc93e0
+Section: Tweaks
 Description: GlassSuiteX (SpringBoard / Settings / CoreAuthUI / widget-host injection build)
 Name: GlassSuiteX
 Author: wkk
@@ -45,7 +45,6 @@ Author: wkk
 Package: com.hx.120
 Architecture: iphoneos-arm64e
 Version: 2.2
-Section: Tweaks
 Maintainer: 半生年华
 Installed-Size: 72
 Depends: mobilesubstrate
@@ -55,33 +54,14 @@ MD5sum: 051b683bdec5c201ceefae7047f920cc
 SHA1: 6148414bba86ffe4f8aae10d4e5c670e257a9033
 SHA256: 8591523a4dd3201719922002f35a8ba3ee21e3a765eb0a7160d77f2205fb99ae
 SHA512: b2a971b77c2703672a7be77c4b32773852edebbd07417894604f60f44ee609b0ebe3a5128740c4973742c9575e7d2fd7f7d3c7c04dbbae105018aea44ad74496
+Section: Tweaks
 Description: 满血120赫兹、qq172942805
 Name: MotionX
 Author: 半生年华
 
-Package: cn.zqbb.appdata
-Architecture: iphoneos-arm64
-Version: 1.3.6-9
-Section: 插件
-Maintainer: zqbb
-Installed-Size: 356
-Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: com.fouadraheb.appdata, netskao.appdata-rootless
-Filename: debs/cn.zqbb.appdata_1.3.6-9_iphoneos-arm64.deb
-Size: 76912
-MD5sum: 9954d76effbe1e3bf024550c2e672c9c
-SHA1: 4a1da2d077bc72fa625cfe4969b88ad2e7484417
-SHA256: 3ec5627a8dbcabe777734890f83e8a1858c7a1a6c7c6a9690ba53e05517111a7
-SHA512: 35f57836b2baa39796db5228fce69897cb918cab310577a1fb5936bc6af949c0dd40f3678c495ec691fcaf7b1e0bb1c9d0f3e2470b9304ac2c920d70bb981391
-Description: 仅备份。
-Name: Hello AppData
-Author: Fouad Raheb <support@fouadraheb.com>
-Icon: https://s1.imagehub.cc/images/2025/02/12/3a8191d7ba1712d1c153e667a49c0a57.png
-
 Package: cn.zqbb.stopautolaunchapps
 Architecture: iphoneos-arm64e
 Version: 1.1
-Section: Tweaks
 Maintainer: zqbb
 Installed-Size: 232
 Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0)
@@ -92,6 +72,7 @@ MD5sum: 39e5898a054ffe614005486a04f93f54
 SHA1: 6ed877f0c5330350c74fdf91cd192e73dc9b4531
 SHA256: 6b9729596683758e067f6ea41cc24893d57018cc944d92d0b27e94085e13fbbd
 SHA512: 9d720f4af647f012d0f266371cf2d8090f5d5d98948a2d445f90ddf5ab648ddfe18111f0d482c140cdb1568823624d41692460acce64364e4feab8a62c373756
+Section: Tweaks
 Description: 禁用ios热启动神经网络引擎,别在后台热加载app咯! 
  - 优点:节约内存,少杀后台. 
  - 玄学:减少重启概率
@@ -102,7 +83,6 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
 Package: com.doimty.insulation
 Architecture: iphoneos-arm64
 Version: 0.1.43.5
-Section: Tweaks
 Maintainer: doimty
 Installed-Size: 920
 Provides: com.be-huge.insulation
@@ -115,6 +95,7 @@ MD5sum: dbf6991ab6dc1637e8c27f6dc2dd99e8
 SHA1: b3bca6f2f1bc4e725b9f97e60bee41bb87ed36c1
 SHA256: dd3fbf44cfdf1702c1cdef7b90a06ae02af25dfb92e43e2a8535f5ab31f9dd9a
 SHA512: c4150082b7ba70a6f51d1b9432a4b90e421c7f090277c4d9440a82d339320e178e676d5158f1d14cf417a9af02e377c8d529f92bd03817447f9dc4d78313a69c
+Section: Tweaks
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Name: insulation
 Author: be-huge & doimty
@@ -122,7 +103,6 @@ Author: be-huge & doimty
 Package: com.evgeniy558.controlcenter18
 Architecture: iphoneos-arm64
 Version: 3.0-beta
-Section: Tweaks
 Maintainer: evgeniy558
 Installed-Size: 22808
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader
@@ -132,6 +112,7 @@ MD5sum: 92d1aed8c271004b0be2b77dc0020281
 SHA1: 27a12d6c6b4fe4fc7546fad0c6387875298f3619
 SHA256: 9513a58e913f60190f372939509cf907b86c631cd34b9ab7ee2a1d51665ec5c2
 SHA512: 259cd603362104eaf3b98eadde549dedd63567778dbe077246ade79eb7ddd9bf581320d1073a9081bfe079f226539cccd76217dcb60f3d6088430f355df6cf85
+Section: Tweaks
 Description: The full iOS 18 Control Center for iOS 16 and 17 (iPhone only).
  ControlCenter18 brings the full iOS 18 Control Center to iOS 16 and 17. It's not a theme or a reskin: modules, pages and gestures work the same way they do on iOS 18.
  .
@@ -197,7 +178,6 @@ SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bu
 Package: com.mrgcgamer.libgcuniversal
 Architecture: iphoneos-arm64e
 Version: 1.7.0
-Section: Tweaks
 Maintainer: MrGcGamer
 Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
 Pre-Depends: rootless-compat(>= 0.9)
@@ -208,6 +188,7 @@ MD5sum: 3e083ce687bca61a27c17b653984e717
 SHA1: 0209b9ea27e175b234bd844f25bfeb4cfcccc0c3
 SHA256: 35bb24f6a99fe2ea870fd6c2729b7161ee1f91556eb98a277f2248410ae7bbf6
 SHA512: 71c186cfc2afbcf33cd4fa19afe5acec1e6909f7a9eb76b4116577539ecd3018526f2b80644af4162127dce8d4b0a1eea35436db6fe5e0296f5b04d500207f7a
+Section: Tweaks
 Description: 开发通用库，部分插件需要此依赖，转换支持roothide。
 Tag: role::developer
 Name: LibGcUniversal
@@ -217,7 +198,6 @@ Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.
 Package: com.wkk.keyboardcatx
 Architecture: iphoneos-arm64
 Version: 1.0-5
-Section: Tweaks
 Maintainer: wkk
 Installed-Size: 960
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
@@ -227,6 +207,7 @@ MD5sum: 697abab057a633d01b3097ba71d57029
 SHA1: 7f9ec79edda4a470d583d22e8add59ae52710cff
 SHA256: 9140cc9200b9b6ecfe5be76df26231074d85511b6ecf0180496d08b32b4d542d
 SHA512: f790df5d177ed8c6af98fe2c326c310e25c298dc6547b92ec787eed6f34fdc052d51b996e46eefe1c6c052d52a5b6ca3e03987fd73b89910ee861bc01ff478c6
+Section: Tweaks
 Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
 Name: 键盘小猫
 Author: wkk
@@ -235,7 +216,6 @@ icon: https://huayuarc.github.io/icon/keyboardcatx.png
 Package: com.wkk.keyboardx
 Architecture: iphoneos-arm64
 Version: 1.2-2end
-Section: Tweaks
 Maintainer: wkk
 Installed-Size: 604
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
@@ -245,6 +225,7 @@ MD5sum: 5fc702d400658d0817e39aaf164366c5
 SHA1: 8ec2a9be3a61782175296eddcf8bdb7d2c09987e
 SHA256: ab461a3efd54dee23941927ef16c5243cb6fce20963163d38bd22fce73de0b97
 SHA512: cffde3c85980123dd1a548d6bdfbcdb3e41d5f2bfa9ba022831ca7422eda4837591d0d6a0eecccfc21bb374e16da52acba0a2bcea643d29f5664fbdb98f1f1a7
+Section: Tweaks
 Description: 键盘调整。
 Name: KeyboardX
 Author: wkk
@@ -253,7 +234,6 @@ icon: https://huayuarc.github.io/icon/keyboardx.png
 Package: com.wkk.onestepx
 Architecture: iphoneos-arm64
 Version: 1.2-3
-Section: Tweaks
 Maintainer: wkk
 Installed-Size: 968
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
@@ -263,6 +243,7 @@ MD5sum: cd5a75e54a2c3429992d0bf52ac7fc97
 SHA1: decca7eb7a458d59f7c131016241ca15b871563d
 SHA256: 9ff0bcc8c9d089287d871776d8eabe3e2f7c2d60ed88e8fcac7aaa74d5109596
 SHA512: b0d0d46ab2abf34d8246d603f09d9199a712d061c28223eb22bf76dcc76b7524a71d451abac180c2ce295f4bf6fd43b7f12223622db27a992be8b215abf724fb
+Section: Tweaks
 Description: cool
 Name: OneStepX
 Author: wkk
@@ -271,7 +252,6 @@ icon: https://huayuarc.github.io/icon/onestepx.png
 Package: com.wkk.smoffice17
 Architecture: iphoneos-arm64e
 Version: 1.0-1
-Section: Tweaks
 Maintainer: wkk
 Installed-Size: 76
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -282,33 +262,15 @@ MD5sum: dd84928085fbb846f8a97dd502df920f
 SHA1: f21d186cd1602907837db2936489f99bd2e64ca8
 SHA256: 829d254e1d20918c233069863e1846c7a37ec416a9d50d23d777bf3c269ac6dd
 SHA512: 4715538103fd3abb90017c1d8e961b9045964aa6c22215a9aaac872bf860ea5434e08968cd04c26f0e8e9ec1bd5ba11e32650fb0ed1618ec23db7dad3b847330
+Section: Tweaks
 Description: 丝滑光标，去掉下划线。
 Name: Smoffice for 丝滑光标
 Author: wkk
 icon: https://huayuarc.github.io/icon/smoffice17.jpg
 
-Package: ru.domo.cocoatop64
-Architecture: iphoneos-arm64e
-Version: 2.2.4-2
-Section: 应用程序
-Maintainer: Ash
-Depends: firmware (>= 15.0)
-Conflicts: ru.domo.cocoatop
-Filename: debs/ru.domo.cocoatop64_2.2.4-2_iphoneos-arm64e.deb
-Size: 262204
-MD5sum: 8e6249a1032e5eea68cc46d3d7e22528
-SHA1: aa688e84413e3ade0cce7fc53648a59fef9c9d1c
-SHA256: 985b12d720c87559aee898529d3a4291ec8bceac65d3c6e36ca0f9b3ece53213
-SHA512: e0a323008c5549b70f70a4016336878060b13a5fef40f3aa4e74dbd3702a03ab7841abc4881b17737235ba35451530ac65eaccac95e192111338a9df624da9c4
-Description: 完美版。
-Author: Domo <domo@rambler.ru>
-Icon: https://siieo.github.io/sileodepictions/CocoaTop/icon.png
-Name: CocoaTop64
-
 Package: com.wkk.copylogx
 Architecture: iphoneos-arm64e
 Version: 1.1-9
-Section: Tweaks
 Maintainer: wkk
 Installed-Size: 1828
 Pre-Depends: rootless-compat(>= 0.9)
@@ -319,6 +281,7 @@ MD5sum: d9aab357651001ca33fc83935cbfd289
 SHA1: f73ca158b4e5e5b9d391bb9221232b7128cade70
 SHA256: 99e5aa244a873fe34761ad3fe2f05bd0d6666084c3def13111cf62b0f4553a41
 SHA512: ea4edd2eed5a0299ea2accd9e2cdbd92bef6302fe259124e6d7e1259ca386ecd962829a079a5504cf581c8904bef221ea098fc7e24fffb9ff52cef3f96ff510e
+Section: Tweaks
 Description: cool！
 Name: CopylogX
 Author: wkk
@@ -327,7 +290,6 @@ Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.
 Package: com.wkk.recordeyex
 Architecture: iphoneos-arm64e
 Version: 1.0-5
-Section: Tweaks
 Maintainer: wkk
 Installed-Size: 532
 Pre-Depends: rootless-compat(>= 0.9)
@@ -338,6 +300,7 @@ MD5sum: 04832d09e5aa3bdcf0ef44035d96f258
 SHA1: 1bada91dad2143fc0e3e7876b56aeb20b9a54f74
 SHA256: 3c0e8cf3790d66788014d90ce69af94d6b56f9ce2dc59c2ce5bec69b70438980
 SHA512: 34e79be4cbe0d83e64c75d570e2b1fac5c531f70583ba9dbf2805e3052291310353e85e3995b2b616a5303de15327a4b859767b3e7bbd37039233a90bf080e8c
+Section: Tweaks
 Description: 自定义快捷录屏的灵动岛录制指示点。
 Name: RecordEyeX
 Author: wkk
@@ -345,7 +308,6 @@ Author: wkk
 Package: com.yechen.ccplayer
 Architecture: iphoneos-arm64e
 Version: 1.7.599
-Section: Tweaks
 Maintainer: 夜辰
 Installed-Size: 2048
 Pre-Depends: rootless-compat(>= 0.9)
@@ -356,6 +318,7 @@ MD5sum: 91c134dce15b21f1f4f3abb5223ea2be
 SHA1: 9fe1d0da9edd2884873e314144b005e05b25c658
 SHA256: 44bf15b28c6dd7f781d2e1bfa7fe15d486d744a2c6e57a6e5aa41257a012c34d
 SHA512: 6a30c826b912f2d304ce726d5fe6f1bd4557876df1e61cbf121e0719bfadf7af1138ecd60ab0f5cd04b949a7f90c2f8813d71ef7d83d09a8fc2170802a8bdd68
+Section: Tweaks
 Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
 Name: cc播放器
 Author: 夜辰
@@ -363,7 +326,6 @@ Author: 夜辰
 Package: com.binglanqjsy.deb
 Architecture: iphoneos-arm64e
 Version: 4.1.6-end
-Section: Tweaks
 Maintainer: 冰蓝
 Installed-Size: 2496
 Pre-Depends: rootless-compat(>= 0.9)
@@ -374,6 +336,7 @@ MD5sum: 9e0c3a628b0dc41747d3eece259e4002
 SHA1: 566d72c0591de11cd1816d415c30fd5e6188a67f
 SHA256: 06cd825f04d6bc6f2da4d15a50ffa5f5c19a2cc308f1475d520df07857c66842
 SHA512: 0d2fa86e7ff670d0f89c90a04208042ba76f880ed1a6884e1919669a5b1123b55bbf91dde90611e8dd9fda754d39256387d79befa6d6c9b5adc00c529ee0806e
+Section: Tweaks
 Description: 添加全局水印相关功能，支持截图水印，录屏水印，套壳截图，套壳录屏。
 Name: 全局水印 Pro
 Author: 冰蓝
@@ -382,7 +345,6 @@ icon: https://huayuarc.github.io/icon/IceBlue.png
 Package: com.binglan.dynamicfx
 Architecture: iphoneos-arm64e
 Version: 1.0.7
-Section: Tweaks
 Maintainer: 冰蓝
 Installed-Size: 772
 Pre-Depends: rootless-compat(>= 0.9)
@@ -393,6 +355,7 @@ MD5sum: d14c463ba6f2c9defff91807679e2685
 SHA1: 2664e7fa994341e3277c6282a82b9d20dc2d63c5
 SHA256: c5ec841151807f67c723b6e394c4a623a290fc0bf60271001c24cef96c31458b
 SHA512: 6544fd15ca5408317fc9c8e86791dff26ca40bdd68b93eb7f58f9edff9aaf92e5aae061859a43b6e7721afc5fb08b89d39a3ab4e488df9723e30210a3866c5b3
+Section: Tweaks
 Description: 灵动岛背景？
 Name: DynamicFX
 Author: 冰蓝
@@ -400,7 +363,6 @@ Author: 冰蓝
 Package: com.wkk.systembox
 Architecture: iphoneos-arm64e
 Version: 1.4-7.1
-Section: Tweaks
 Maintainer: wkk
 Installed-Size: 1572
 Pre-Depends: rootless-compat (>= 0.9)
@@ -411,6 +373,7 @@ MD5sum: 73e341a1680829aa52433d12b0473120
 SHA1: f520d221266f4e5f7f2dc1b40c0d324db3bc2347
 SHA256: defb576250d802aaad45ea082737086a1b97946929c7b832491df1e774823ebd
 SHA512: 97f475e99cf7fe7d0951d84ed2c99d336a6aaed9cd63fe5ef29bc8ce60ea21ead1724027bd49978014530afed2afe5eb22f2ecaf27d13695da129188ebdb738d
+Section: Tweaks
 Description: cool
 Name: SystemX
 Author: wkk
@@ -419,7 +382,6 @@ Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.
 Package: com.hang.squidgesturepro-ios17fix
 Architecture: iphoneos-arm64e
 Version: 1.0.10
-Section: Tweaks
 Maintainer: 航
 Installed-Size: 92
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
@@ -429,6 +391,7 @@ MD5sum: 714a997bb37f8e6321132cdbd29d49a3
 SHA1: 4c670045ceda3b814a6693c13129e349a43dd5ab
 SHA256: 83007a6abe2b5f286d55a09fa05902274baa223355ebff6f8d4e8930396428ed
 SHA512: 4d1a5dd6a26c069617f924288f2d22631b6723aa1ff80b91cab852b4416f81add145e39c9c2a769470cbf51edd6dbca20491d0880418323b311ac955a71084bf
+Section: Tweaks
 Description: 修复 SquidGesturePro 在 iOS 17 启动快捷指令时导致的安全模式。
 Name: 乌贼手势 iOS 17 补丁
 Author: 航
@@ -437,7 +400,6 @@ icon: https://huayuarc.github.io/icon/squidgesturepro.jpg
 Package: com.wkk.lyricislandx
 Architecture: iphoneos-arm64e
 Version: 1.0-4
-Section: Tweaks
 Maintainer: 🐶陈庆
 Installed-Size: 548
 Pre-Depends: rootless-compat(>= 0.9)
@@ -448,6 +410,7 @@ MD5sum: a2fa8115c2edd49a15587ba25d10f923
 SHA1: 2e2c0521613892e2603fcca769e85f32551a3522
 SHA256: 866797bd171bb7c446ba8950557c64b54e94bbb317a5e2b23e5112172dff718e
 SHA512: 2032f0ba5041729cf9d48c22fab72f33da76fa838613217302308a4ae5fc9cb48297962a8e27ed870ce0524b4ac16399784396cdf39f5671b4fbc88d15e817e0
+Section: Tweaks
 Description: 歌词上岛，精致细节。
 Name: LyricIslandX
 Author: 🐶陈庆
@@ -457,7 +420,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Package: com.Axs.glasssuitex
 Architecture: iphoneos-arm64e
 Version: 2.0-9
-Section: Tweaks
 Maintainer: 陈庆
 Installed-Size: 7700
 Pre-Depends: rootless-compat(>= 0.9)
@@ -468,6 +430,7 @@ MD5sum: 6bb84fff081319c6d750bc2ec58c1b22
 SHA1: 6d5a1faa22f080d61832e83a88e92766d86c5d74
 SHA256: bf28762ee3ceef0db0bab55525da948c847e52eb3578e09c02d9944d978aab06
 SHA512: 34802fa463e6cbf3341bcd054c73290369d809b109793016d48ee82b9f1359f8b97515bccee9ba6539b3281155ade751873be73ff022cfc68ae61df2088b82c6
+Section: Tweaks
 Description: Chen Qingge's Jigou plugin, no matter what junk it is, dares to sell it for 588 yuan? ?
 Name: GlasscapeX
 Author: 陈庆
@@ -477,7 +440,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
 Package: com.wkk.kunicondance
 Architecture: iphoneos-arm64e
 Version: 1.0-1
-Section: Tweaks
 Maintainer: 🐶陈庆
 Installed-Size: 352
 Pre-Depends: rootless-compat(>= 0.9)
@@ -488,6 +450,7 @@ MD5sum: fafddfa45aa11739fd9160c365f48358
 SHA1: 3781a1d7fc0930b439e2250d2cb03e621b8da0cf
 SHA256: d84c628710e7e0d336066f8beafbe14ceecb192ce66c7611a273e888628f7689
 SHA512: f2c97b88cb10659153e1b3ad28063cfdf7ddcb9877726380934076408cd34d7f0fb2e9328675d8e0f7e91a7432379d0108a6c99086ebc6e723d3eb90a0b89bfa
+Section: Tweaks
 Description: 爱坤跳舞。触发方式：摇晃一下手机。
 Name: KunIconDance
 Author: 🐶陈庆
@@ -497,7 +460,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Package: com.wkk.dialguardx
 Architecture: iphoneos-arm64e
 Version: 1.0-8
-Section: Tweaks
 Maintainer: 🐶陈庆
 Installed-Size: 1668
 Pre-Depends: rootless-compat(>= 0.9)
@@ -508,53 +470,16 @@ MD5sum: b8334124d1d1597e381e5fa7fc9b4715
 SHA1: 69dc60bed6569be43f0937d1506a049b04e54449
 SHA256: fcb9c38c23c22a75c2490c7763e5c7710757dc667827c91a718a864a2ce989aa
 SHA512: 4a26e187bb298bac6a13f6e19878d35aab980a725931707ca93295bdde5618db294e3894afdde82abb1086cf2badad4b4a879b4bc01117f354e6966b094b7e46
+Section: Tweaks
 Description: 电话短信拦截与录音。
 Name: DialGuardX
 Author: 🐶陈庆
 Icon: https://axs66.github.io/pro/icon/call.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
-Package: com.wkk.systembox
-Architecture: iphoneos-arm64e
-Version: 2.0-2
-Section: Tweaks
-Maintainer: 🐶陈庆
-Installed-Size: 2428
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/系统插件.deb
-Size: 1237226
-MD5sum: e2247f6d6c4b3aec8bb5fd965046003e
-SHA1: 25b7d2243259e3e17cc82606cc2e58d46bc5de21
-SHA256: 8e9faa4eb70f201c49bc79dee21ee854ab433f00a85fb968eea38a259a682a0a
-SHA512: df2d2b1a89951143ba9f6d5a023009b70ad66dbcfdcd786254918367ac4860fbeec7abf1173d0155e1daf65ea541f82725b2f2d0348116fca13e09bc3d75d313
-Description: 军刀。
-Name: SystemX
-Author: 🐶陈庆
-Icon: https://axs66.github.io/pro/icon/systembox.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
-
-Package: com.yu.stagepair
-Architecture: iphoneos-arm64e
-Version: 0.2.11-15
-Section: Yu-Tweaks
-Maintainer: 鱼教兽
-Installed-Size: 664
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy (>= 1.1.6-4)
-Filename: debs/自用面板.deb
-Size: 96112
-MD5sum: eed7351b93936917c24e8adf68b42d8d
-SHA1: 141ec809e573ce571e00c7ed1f1d4b5a9ed12c6a
-SHA256: 7b084967b0211af7b0828ffe3efb3db1298e2c5c001d6b6b418ada63f6d1adb6
-SHA512: 5cb68ee28a5fbc225891ec8d748622f1856e92f30ddd7d6b7a69852dae47b11e0e0af8510674255c1ff7d74fdc2cd702638cec96a358850fa39f782f8f172833
-Description: Corner-swipe app chooser calling Panoramic pairing URL
-Name: Nexus X
-Author: 鱼教兽
-
 Package: dylv.liquidass
 Architecture: iphoneos-arm64e
 Version: 0.1.2t+r2
-Section: Tweaks
 Maintainer: dylv
 Installed-Size: 11904
 Pre-Depends: rootless-compat(>= 0.9)
@@ -567,35 +492,15 @@ MD5sum: bd77b2a5de9c5408bb647ac653aac9e0
 SHA1: 190c0180047aede2b7c87e3f832f27481c870484
 SHA256: d186711ed03e1bd9277b831910ea315250c1d0e227efc18e10db6bc9460b0897
 SHA512: 871bb55addae6c10e6f7847764b81c7068f075a80ec35f94538d0182cf971f938c17b2bc54e4c1d3f12c82c8576e5111e2e01a8e0229de07d37d61f1fdb06d7f
+Section: Tweaks
 Description: next level diarrhea
 Name: Liquid (Gl)ass
 Author: dylv
 Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
 
-Package: cn.zqbb.hello.keyboard.ai
-Architecture: iphoneos-arm64e
-Version: 6.6.6-3
-Section: zqbb Tweaks
-Maintainer: zqbb
-Installed-Size: 11100
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.zqbb.hello.keyboard.ai
-Filename: debs/键盘侠6.6.6-3.deb
-Size: 2812288
-MD5sum: ca14c1e720358597e634ef3507b327de
-SHA1: f199bc5abbc73677d1d049da9a5414646ccdc0d6
-SHA256: 4760db713f0d7920df143d435bf8631616f0c67b5523971ec0bdf64850ed1f5e
-SHA512: 5d661f8d41560bfcd9786966aff6765525b037029cfb98e6beffe549a456d4b205f8e8e094dc7a416150c26394c8fdbbed8d25c4dbeb466de32467fe33ded5bd
-Description: Quickly activate AI mode.
-Name: Hello 键盘侠 (roothide)
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
-SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
-
 Package: com.bvn.squidgesturepro.rl
 Architecture: iphoneos-arm64e
 Version: 2.7.6K
-Section: Tweaks
 Maintainer: SquidForce, Backup
 Installed-Size: 6620
 Pre-Depends: rootless-compat(>= 0.9)
@@ -607,6 +512,7 @@ MD5sum: 43e782c229ff0e8d962c2d2a0832fa9d
 SHA1: c50fe64e36912dcc50617055adc3adac8eb84a84
 SHA256: b1c6891e2c8417a88eb78fc277b6f580f289beb07f84ca2bae1c73d881efaade
 SHA512: 273e9d82af98c73ca6989c762cd960f39a7fe8a1d1e29606641f256b14d0b765798fc7992b8c0bd26209700654669dccfae0df6d326259fdef75278a5da421f1
+Section: Tweaks
 Description: 一款手势增强插件。专业版支持将多项操作聚合到同一个手势，并以面板形式展示；后续还会支持动作流。
  * A gesture tweak. Pro version supports centralizing multiple actions into a single gesture, displayed as a panel. Action flows will be supported in the future.
  * 触发方式 / Trigger method
@@ -621,7 +527,6 @@ icon: https://huayuarc.github.io/icon/SquidGesture@2x.png
 Package: com.bvn.squidextender.rl
 Architecture: iphoneos-arm64e
 Version: 3.7.4K
-Section: Tweaks
 Maintainer: SquidForce, Backup
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy, com.bvn.squidforcecrack.rl
@@ -632,9 +537,83 @@ MD5sum: 6f5a37461d9a3b1ca9b233c8f7ee6602
 SHA1: e399fd54841967e765a718fde5ace7017fe33e55
 SHA256: 6db9d60ccdd66e732693522fd2972a1d48d07923f30777e8733024893c3f85f6
 SHA512: bd8930a5635dab09a531acb15c10490a911d75fbbb52664aeb9634463042e9e4d1f2040a40d9be8b79814c656c4f1fcab5d8fd7b91ae5633e433a5bb178ed2e5
+Section: Tweaks
 Description: An immersive, highly customizable interface and functionality with extended keyboard tweak. It will bring a toolbar to your keyboard.
  * 沉浸式、高度可自定义的键盘增强插件，会在键盘上方增加工具栏。
 Name: SquidExtender VH
 Author: SquidForce, Backup
 icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
 
+Package: com.yu.stagepair
+Architecture: iphoneos-arm64e
+Version: 0.2.11-15
+Maintainer: 鱼教兽
+Installed-Size: 664
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy (>= 1.1.6-4)
+Filename: debs/自用面板.deb
+Size: 96112
+MD5sum: eed7351b93936917c24e8adf68b42d8d
+SHA1: 141ec809e573ce571e00c7ed1f1d4b5a9ed12c6a
+SHA256: 7b084967b0211af7b0828ffe3efb3db1298e2c5c001d6b6b418ada63f6d1adb6
+SHA512: 5cb68ee28a5fbc225891ec8d748622f1856e92f30ddd7d6b7a69852dae47b11e0e0af8510674255c1ff7d74fdc2cd702638cec96a358850fa39f782f8f172833
+Section: 自用
+Description: Corner-swipe app chooser calling Panoramic pairing URL
+Name: Nexus X
+Author: 鱼教兽
+
+Package: cn.zqbb.appdata
+Architecture: iphoneos-arm64
+Version: 1.3.6-9
+Maintainer: zqbb
+Installed-Size: 356
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.fouadraheb.appdata, netskao.appdata-rootless
+Filename: debs/cn.zqbb.appdata_1.3.6-9_iphoneos-arm64.deb
+Size: 76912
+MD5sum: 9954d76effbe1e3bf024550c2e672c9c
+SHA1: 4a1da2d077bc72fa625cfe4969b88ad2e7484417
+SHA256: 3ec5627a8dbcabe777734890f83e8a1858c7a1a6c7c6a9690ba53e05517111a7
+SHA512: 35f57836b2baa39796db5228fce69897cb918cab310577a1fb5936bc6af949c0dd40f3678c495ec691fcaf7b1e0bb1c9d0f3e2470b9304ac2c920d70bb981391
+Section: 插件
+Description: 仅备份。
+Name: Hello AppData
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: https://s1.imagehub.cc/images/2025/02/12/3a8191d7ba1712d1c153e667a49c0a57.png
+
+Package: ru.domo.cocoatop64
+Architecture: iphoneos-arm64e
+Version: 2.2.4-2
+Maintainer: Ash
+Depends: firmware (>= 15.0)
+Conflicts: ru.domo.cocoatop
+Filename: debs/ru.domo.cocoatop64_2.2.4-2_iphoneos-arm64e.deb
+Size: 262204
+MD5sum: 8e6249a1032e5eea68cc46d3d7e22528
+SHA1: aa688e84413e3ade0cce7fc53648a59fef9c9d1c
+SHA256: 985b12d720c87559aee898529d3a4291ec8bceac65d3c6e36ca0f9b3ece53213
+SHA512: e0a323008c5549b70f70a4016336878060b13a5fef40f3aa4e74dbd3702a03ab7841abc4881b17737235ba35451530ac65eaccac95e192111338a9df624da9c4
+Section: 插件
+Description: 完美版。
+Author: Domo <domo@rambler.ru>
+Icon: https://siieo.github.io/sileodepictions/CocoaTop/icon.png
+Name: CocoaTop64
+
+Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64e
+Version: 6.6.6-3
+Maintainer: zqbb
+Installed-Size: 11100
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: debs/键盘侠6.6.6-3.deb
+Size: 2812288
+MD5sum: ca14c1e720358597e634ef3507b327de
+SHA1: f199bc5abbc73677d1d049da9a5414646ccdc0d6
+SHA256: 4760db713f0d7920df143d435bf8631616f0c67b5523971ec0bdf64850ed1f5e
+SHA512: 5d661f8d41560bfcd9786966aff6765525b037029cfb98e6beffe549a456d4b205f8e8e094dc7a416150c26394c8fdbbed8d25c4dbeb466de32467fe33ded5bd
+Section: 插件
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠 (roothide)
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
