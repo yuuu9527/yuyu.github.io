@@ -58,6 +58,27 @@ Description: 满血120赫兹、qq172942805
 Name: MotionX
 Author: 半生年华
 
+Package: cn.octoforce.squidextender
+Architecture: iphoneos-arm64e
+Version: 3.7.4
+Maintainer: SquidForce, Backup
+Installed-Size: 9988
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
+Conflicts: com.squidforce.squidextender
+Filename: debs/cn.octoforce.squidextender-3.7.4-roothide.deb
+Size: 2236912
+MD5sum: c920bd8c454f8a9f8e8ee3f2e4e51a6e
+SHA1: 4f89b8ccdda6c93b174b441c87447e13126d0b37
+SHA256: 52a03aa40b3aed65f50f32b73286f587444e5d057d8999cdc294eae46fe0bb98
+SHA512: e2b556a708f5959123a5c50de8c65f66aca43d547e2d1cb3b46c34d36e2efc9e6a640fb7b1cdc8f47ec3dc523a43163e29bd5d732b5056b8aac21abab7386581
+Section: 插件
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
+Name: SquidExtender(激活码版)
+Author: SquidForce, Backup
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
+icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
+
 Package: cn.zqbb.stopautolaunchapps
 Architecture: iphoneos-arm64e
 Version: 1.1
@@ -191,6 +212,42 @@ Tag: role::developer
 Name: LibGcUniversal
 Author: MrGcGamer
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.keyboardcatx
+Architecture: iphoneos-arm64e
+Version: 1.0-5
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: debs/com.wkk.keyboardcatx-1.0-5-roothide.deb
+Size: 180088
+MD5sum: b6e25ee29a8187107d6f302b66b9238d
+SHA1: db73d3b1ca06581b091b09e0c207a84e6863b80f
+SHA256: 3323aa6c32d491f9d4fb54f3d9b8ab7b7e51683228e3a7e1bd95bb2961b923bd
+SHA512: 4120b2c87ed2c8aca483a80c17c95867194ea6b930b020008ed903e171e353ac95cebb04c579077f066e75aea2c6888181233398ba7bcc2e7e129f0d3c6cd6d6
+Section: 插件
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Name: 键盘小猫
+Author: wkk
+icon: https://huayuarc.github.io/icon/keyboardcatx.png
+
+Package: com.wkk.onestepx
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Maintainer: wkk
+Installed-Size: 968
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.wkk.onestepx-1.2-3-roothide.deb
+Size: 156680
+MD5sum: 9b92f83ef4c6bfbd7a4beb525928fa90
+SHA1: b73bf774fbd006e59ddfa10faa6637c95a5b5778
+SHA256: a1a34d535b0c576dcbeff49d8a0e19a1dd9295755fd4254558cd0bab3a8955cf
+SHA512: faa20ac1fd857dcabd867c6cbded39f0c7617606708d64c6e84dc06963d5c00aa0d118cc0fa9d18aaf1c16b05c3c343fdf624a773e173ef62e6f6ae7d5096ccb
+Section: 插件
+Description: cool
+Name: OneStepX
+Author: wkk
+icon: https://huayuarc.github.io/icon/onestepx.png
 
 Package: com.wkk.smoffice17
 Architecture: iphoneos-arm64e
