@@ -305,6 +305,23 @@ Name: Smoffice for 丝滑光标
 Author: wkk
 icon: https://huayuarc.github.io/icon/smoffice17.jpg
 
+Package: com.yu.freezelens
+Architecture: iphoneos-arm64e
+Version: 5.3.2-6
+Maintainer: 鱼教兽
+Installed-Size: 464
+Depends: mobilesubstrate
+Filename: debs/com.yu.freezelens_5.3.2-6_iphoneos-arm64e.deb
+Size: 43564
+MD5sum: 4c24f64c60ba43caba8d94ebeb052bb5
+SHA1: 1388f9299ac6e061241ae438957052c9dc30fa46
+SHA256: 64e4c5460e1c7d7bca7639f24d619dcb9e301e7917a77a3d3fc3feb06af0e965
+SHA512: 12b51a0a60c3141258cf780f82216e18ef7e40c99a71c90f839449f062215a7920b69d29fe7e578313904ea879152f43adc79f60f1bfbdc24317e23d3d3c56e4
+Section: 插件
+Description: 戳链接定格画面，拖着圆镜瞅细节。入口 yufreezelens://freeze，双击或×收摊。
+Name: 鱼鱼放大镜
+Author: 鱼教兽
+
 Package: com.local.ios27statusbar
 Architecture: iphoneos-arm64e
 Version: 1.4.0~ios16native2
