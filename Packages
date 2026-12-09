@@ -522,26 +522,6 @@ Name: SquidGesturePro
 Author: SquidForce, Backup
 icon: https://huayuarc.github.io/icon/SquidGesture@2x.png
 
-Package: com.bvn.squidextender.rl
-Architecture: iphoneos-arm64e
-Version: 3.7.4K
-Maintainer: SquidForce, Backup
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy, com.bvn.squidforcecrack.rl
-Conflicts: com.squidforce.squidextender,cn.octoforce.squidextender
-Filename: debs/鱿鱼键盘.deb
-Size: 2569600
-MD5sum: 6f5a37461d9a3b1ca9b233c8f7ee6602
-SHA1: e399fd54841967e765a718fde5ace7017fe33e55
-SHA256: 6db9d60ccdd66e732693522fd2972a1d48d07923f30777e8733024893c3f85f6
-SHA512: bd8930a5635dab09a531acb15c10490a911d75fbbb52664aeb9634463042e9e4d1f2040a40d9be8b79814c656c4f1fcab5d8fd7b91ae5633e433a5bb178ed2e5
-Section: Tweaks
-Description: An immersive, highly customizable interface and functionality with extended keyboard tweak. It will bring a toolbar to your keyboard.
- * 沉浸式、高度可自定义的键盘增强插件，会在键盘上方增加工具栏。
-Name: SquidExtender VH
-Author: SquidForce, Backup
-icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
-
 Package: com.yu.stagepair
 Architecture: iphoneos-arm64e
 Version: 0.2.11-15
