@@ -80,6 +80,24 @@ Author: zqbb
 Name: Hello 3Q
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
 
+Package: com.be-huge.insulation
+Architecture: iphoneos-arm64
+Version: 0.1.38.1
+Maintainer: doimty
+Installed-Size: 828
+Depends: firmware (>= 15.0)
+Filename: debs/com.be-huge.insulation_0.1.38.1_iphoneos-arm64.deb
+Size: 59856
+MD5sum: dc55ba7377e9d606aadd389bd8bb825f
+SHA1: 0d67711a4c800bab0667846ce394ae5f4358a1df
+SHA256: 19525d7e7df4934f2548343f435e96a83cc854588bc27cbfe7c921bd9dd85522
+SHA512: dc7f4e2ed4d3ca717fd00aa5eeb9c0ddcd9a29321a9a0512a29cd183a74fb174d98495e1ae99162da1e077276b3029784a860607962173b55b05862a83dcd8b5
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
+
 Package: com.doimty.insulation
 Architecture: iphoneos-arm64
 Version: 0.1.43.5
