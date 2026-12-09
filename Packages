@@ -24,24 +24,6 @@ Description: 只保留锁屏液态时钟（基于官方 1.0.0-78 裁剪的极简
 Name: Liquid Clock Only
 Author: dylv&泽哥
 
-Package: com.wkk.glasssuitex
-Architecture: iphoneos-arm64e
-Version: 1.1-2+settingsfix2
-Maintainer: wkk
-Installed-Size: 3920
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
-Filename: debs/26系统弹窗自用.deb
-Size: 472506
-MD5sum: 72d6716ee1e130c67756aa82b4a0b0cb
-SHA1: 9344dbb1f7971635fcd0878ae09090730edbfc37
-SHA256: 32aa7d680e59acb4210ca37f36e84b1c99611ee9915dfb1fcdf9072f2b3ec7b4
-SHA512: 04bfdef51a9b321412f5b8cf84acda5ef28a81afb5c08724e231bafdadba3891778eddf4e24967604c5c9615dcc23865c976c296c8b363ce5254164328bc93e0
-Section: Tweaks
-Description: GlassSuiteX (SpringBoard / Settings / CoreAuthUI / widget-host injection build)
-Name: GlassSuiteX
-Author: wkk
-
 Package: com.hx.120
 Architecture: iphoneos-arm64e
 Version: 2.2
