@@ -79,6 +79,25 @@ Author: SquidForce, Backup
 SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
 icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
 
+Package: cn.zqbb.appdata
+Architecture: iphoneos-arm64e
+Version: 1.5.0-5
+Maintainer: zqbb
+Installed-Size: 356
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.fouadraheb.appdata, netskao.appdata-rootless
+Filename: debs/cn.zqbb.appdata_1.5.0-5_iphoneos-arm64e.deb
+Size: 76896
+MD5sum: 52f5d3547b95424a73b716a8f77deb0c
+SHA1: cefbd839e74ecbf19d4ebaba791f0956f74c3f34
+SHA256: 18bce23797dd6bb1f07d2aca5fc327989088b0c9dc3083efbc6f8d542d788c14
+SHA512: bc73b9161dce25041ebe7f959045e2d1a7d09892831f8190bcd3655701dd8e3266ed215e3a6011e74e41f9ea9f2b8ed7e0eefc89c44903029edc8cfd4d03f152
+Section: 插件
+Description: View & Manage Applications Data from your Home Screen
+Name: Hello AppData
+Author: Fouad Raheb <support@fouadraheb.com>
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.appdata
+
 Package: cn.zqbb.stopautolaunchapps
 Architecture: iphoneos-arm64e
 Version: 1.1
@@ -99,6 +118,24 @@ Description: 禁用ios热启动神经网络引擎,别在后台热加载app咯!
 Author: zqbb
 Name: Hello 3Q
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
+
+Package: com.be-huge.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.38.1
+Maintainer: doimty
+Installed-Size: 780
+Depends: firmware (>= 15.0)
+Filename: debs/com.be-huge.insulation-0.1.38.1-roothide.deb
+Size: 57096
+MD5sum: 3a7e3d94795ffd6e82e88a56ca5a729a
+SHA1: 031eb53a22da073dfb5ce32e9d536a47a73ac909
+SHA256: b3bb8dc73e926d0ee785002f05b84cc92baf9be07a1e92c25cf56a44a95ea8c9
+SHA512: fb49e12f9acc4941537d48043a24bae7f9804e1f0dbb3ec52745c9c46ce9e96d3a1cf6122db9a8445d41f238cdcac396fbd998017345123c9931e6f6b1af219c
+Section: 插件
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+icon: https://huayuarc.github.io/icon/Insulation.png
 
 Package: com.bvm.wuzeililiang
 Architecture: iphoneos-arm64e
