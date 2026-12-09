@@ -11,7 +11,7 @@
       "pkgs": []
     },
     {
-      "name": "wkk",
+      "name": "wkk插件",
       "orig": "",
       "pkgs": [
         "com.wkk.glasssuitex",
