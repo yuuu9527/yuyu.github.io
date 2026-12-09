@@ -211,6 +211,24 @@ Name: 键盘小猫
 Author: wkk
 icon: https://huayuarc.github.io/icon/keyboardcatx.png
 
+Package: com.wkk.onestepx
+Architecture: iphoneos-arm64
+Version: 1.2-3
+Maintainer: wkk
+Installed-Size: 968
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.wkk.onestepx_1.2-3_iphoneos-arm64.deb
+Size: 159564
+MD5sum: cd5a75e54a2c3429992d0bf52ac7fc97
+SHA1: decca7eb7a458d59f7c131016241ca15b871563d
+SHA256: 9ff0bcc8c9d089287d871776d8eabe3e2f7c2d60ed88e8fcac7aaa74d5109596
+SHA512: b0d0d46ab2abf34d8246d603f09d9199a712d061c28223eb22bf76dcc76b7524a71d451abac180c2ce295f4bf6fd43b7f12223622db27a992be8b215abf724fb
+Section: Tweaks
+Description: cool
+Name: OneStepX
+Author: wkk
+icon: https://huayuarc.github.io/icon/onestepx.png
+
 Package: com.wkk.smoffice17
 Architecture: iphoneos-arm64e
 Version: 1.0-1
