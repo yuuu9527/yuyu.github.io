@@ -2,5 +2,9 @@
   "com.yu.stagepair_0.2.9-13_iphoneos-arm64e.deb": {
     "name": "",
     "desc": "快捷分屏面板"
+  },
+  "com.opa334.choicy-1.5.4-roothide.deb": {
+    "name": "Choicy禁止注入",
+    "desc": ""
   }
 }
