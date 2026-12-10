@@ -136,6 +136,25 @@ Author: zqbb
 Name: Hello 3Q
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
 
+Package: com.axs.debpush
+Architecture: iphoneos-arm64
+Version: 5.2.0-16
+Maintainer: Axs
+Installed-Size: 624
+Depends: firmware (>= 15.0), dpkg
+Filename: debs/com.axs.debpush_5.2.0-16_iphoneos-arm64.deb
+Size: 111660
+MD5sum: c1b41f83dccbb4a07d1d4185ae123258
+SHA1: 0b05ea8b56dd2478397fb8c58d7a9fe31a852b12
+SHA256: 5265650d172f191606fdd79857ba7903e6aa2abcd740e93ea66e1efac1f0d9fc
+SHA512: f0d86c038b2200679deffbd8d9914aab810af5fb1c8dbc8ba6535896aaa650d8901b3f956f9d621380c5d6852d48dbc4ea9bb9bee50eba028a33093b23f0302d
+Section: 插件
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Name: DebPush
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
+
 Package: com.be-huge.insulation
 Architecture: iphoneos-arm64e
 Version: 0.1.38.1
