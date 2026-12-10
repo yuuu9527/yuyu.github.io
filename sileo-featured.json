@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{300, 193.333}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://yuuu9527.github.io/yuyu.github.io/Banner.jpeg",
+      "title": "鱼教兽的狗头结界",
+      "displayText": false,
+      "hideShadow": true
+    }
+  ]
+}
