@@ -6,5 +6,9 @@
   "com.opa334.choicy-1.5.4-roothide.deb": {
     "name": "Choicy禁止注入",
     "desc": ""
+  },
+  "com.cydiabc.debkeeper-roothide_1.3.7_iphoneos-arm64e.deb": {
+    "name": "Deb保存管理器",
+    "desc": ""
   }
 }
