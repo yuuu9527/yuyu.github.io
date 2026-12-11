@@ -172,35 +172,6 @@ Name: 乌贼本地离线授权
 Author: BVN
 icon: https://huayuarc.github.io/icon/wuzeililiang.jpg
 
-Package: com.cydiabc.debkeeper-roothide
-Architecture: iphoneos-arm64e
-Version: 1.3.7
-Maintainer: Cydiabc
-Installed-Size: 832
-Depends: firmware (>= 15.0)
-Filename: debs/com.cydiabc.debkeeper-roothide_1.3.7_iphoneos-arm64e.deb
-Size: 167968
-MD5sum: 700f9a64f3a777eb4927da045def093e
-SHA1: e927776d14018782914bb293c0ded2f691fa87c0
-SHA256: 004698cc3b470a1abda16baa51970d9a36c2c15081b6e64bf78a6d5d28e43683
-SHA512: 95c14344df784e7eba76c1e6c68fb42c3370015b2efc1ceb28b4f4b06aa689de350f203ba316262085405a50200a7e5391fc822cb728fbed4dbd32c5da171880
-Section: 插件
-Description: DebKeeper 自动保存 Sileo / apt / dpkg 下载的 deb 包，并内置文件管理器。<br />
- · 自动收包：下载完成并校验通过即保存至 /var/mobile/Documents/CydiabcDebs，文件监听 + 定时扫描双保险<br />
- · 详情页「下载」按钮：不安装直接存包，多架构包自动适配当前系统（arm64e / arm64 / arm 逐级降级）<br />
- · Sileo 内嵌管理器：新闻页右上角文件夹按钮，无需跳转即可管理全部 deb<br />
- · 智能列表：自动显示源里的插件名称、包名解析、时间 / 名称 / 大小排序、模糊搜索<br />
- · 导出分享：单个分享、多选打包 ZIP、系统面板直发 AirDrop / 微信 / 文件 App<br />
- · 长按预览详情，导出分享 / 打开 Filza / 删除文件<br />
- · 菜单：多选导出 / 跳转 Filza / 排序方式 / 启用·关闭下载 / 删除全部<br />
- · 已保存的 deb 支持跳转 Filza 定位查看
-A12: 1
-Name: Deb保存管理器
-Author: Cydiabc
-Sponsor: Ai-小苹果™
-Icon: file:///Applications/Cydia.app/Sections/System.png
-Icon2: 17.png
-
 Package: com.evgeniy558.controlcenter18
 Architecture: iphoneos-arm64
 Version: 3.0-beta
