@@ -10,5 +10,9 @@
   "com.cydiabc.debkeeper-roothide_1.3.7_iphoneos-arm64e.deb": {
     "name": "Deb保存管理器",
     "desc": ""
+  },
+  "com.dao.prefnest_1.2.2_iphoneos-arm64e.deb": {
+    "name": "插件收纳",
+    "desc": ""
   }
 }
