@@ -303,6 +303,24 @@ Depiction: https://opa334.github.io/depic/Choicy/index.html
 Author: opa334 <opa334@protonmail.com>
 icon: https://huayuarc.github.io/icon/choicy.jpg
 
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Maintainer: wkk
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.2-3_iphoneos-arm64e.deb
+Size: 260812
+MD5sum: d62b5cb341bbea00671dcaa88e787552
+SHA1: afbe3e4bfeb4f51b2d7b47744b0f14c9ff78b292
+SHA256: a065e673bc600f07837af2dd7175c37ee5fbe0235fe89e80b9e735b647ff6ac5
+SHA512: 82ad9e9d48ae688e6e846594f0b81fce89a7f1bc0aecd9d5292fb712d1449e882d127c3b000fa73332dd7acf077ec667fd22d860a7bb245d695f3cd99c2afb2a
+Section: 插件
+Description: cool！
+Name: CopylogX
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.keyboardcatx
 Architecture: iphoneos-arm64e
 Version: 1.0-5
@@ -409,25 +427,6 @@ Description: 完美版。
 Author: Domo <domo@rambler.ru>
 Icon: https://siieo.github.io/sileodepictions/CocoaTop/icon.png
 Name: CocoaTop64
-
-Package: com.wkk.copylogx
-Architecture: iphoneos-arm64e
-Version: 1.1-9
-Maintainer: wkk
-Installed-Size: 1828
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Filename: debs/wkk剪辑板_1.1-9.deb
-Size: 384664
-MD5sum: d9aab357651001ca33fc83935cbfd289
-SHA1: f73ca158b4e5e5b9d391bb9221232b7128cade70
-SHA256: 99e5aa244a873fe34761ad3fe2f05bd0d6666084c3def13111cf62b0f4553a41
-SHA512: ea4edd2eed5a0299ea2accd9e2cdbd92bef6302fe259124e6d7e1259ca386ecd962829a079a5504cf581c8904bef221ea098fc7e24fffb9ff52cef3f96ff510e
-Section: 插件
-Description: cool！
-Name: CopylogX
-Author: wkk
-Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
 Package: com.wkk.recordeyex
 Architecture: iphoneos-arm64e
