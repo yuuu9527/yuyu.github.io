@@ -339,6 +339,24 @@ Name: OneStepX
 Author: wkk
 icon: https://huayuarc.github.io/icon/onestepx.png
 
+Package: com.wkk.sileodebbackupx
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Maintainer: wkk
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.wkk.sileodebbackupx_1.0-1_iphoneos-arm64e.deb
+Size: 5136
+MD5sum: 51495aebdf137b2d15fc56187ab52652
+SHA1: 62495a25e4f07cc60c370a899e0e7a2ed34134a4
+SHA256: daecf2fd6444e0c4a63ccdad5df87369ffcb0d0811b6dc5dbc2c5d1bcc29a1bd
+SHA512: 200b946f5f712932f0c443f0124c0189e0d47fa6a83359cf0da810a3cbf7b49c46a008c95938f6326e351961080254d63f794dedf67269b27b527d60581c9793
+Section: 插件
+Description: 自动备份 Sileo 从软件源下载的 DEB（包括依赖和更新），保存位置：/var/mobile/Documents/SileoDEB。
+Name: deb 保存器
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
 Package: com.wkk.smoffice17
 Architecture: iphoneos-arm64e
 Version: 1.0-1
