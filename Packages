@@ -1,3 +1,20 @@
+Package: com.yu.freezelens
+Architecture: iphoneos-arm64e
+Version: 5.3.4-10
+Maintainer: 鱼教兽
+Installed-Size: 636
+Depends: mobilesubstrate
+Filename: debs/com.yu.freezelens_5.3.4-10_iphoneos-arm64e.deb
+Size: 54648
+MD5sum: 3eceee98a9f19d6db48e36d2782759fd
+SHA1: 09fb36eb78334c4e2b18be4cd73543eb464bb680
+SHA256: 06e274b0ee47ddba8db9d3521df70d29f4d53d02c26a80c9f5a8e3246734d9d2
+SHA512: a34a850d083373ca903b39355eaa9a0072af69f72e35b00ea1ef591d865ecd728899b1819c78f6ae008856b6ce92e7e208c195fd8bb5560d20fcd7621792637b
+Section: 自用
+Description: 配合wkk手势
+Name: 放大镜
+Author: 鱼教兽
+
 Package: com.yu.stagepair
 Architecture: iphoneos-arm64e
 Version: 0.2.9-13
