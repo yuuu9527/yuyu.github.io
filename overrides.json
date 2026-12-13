@@ -14,5 +14,9 @@
   "com.dao.prefnest_1.2.2_iphoneos-arm64e.deb": {
     "name": "插件收纳",
     "desc": ""
+  },
+  "com.yu.freezelens_5.3.4-10_iphoneos-arm64e.deb": {
+    "name": "放大镜",
+    "desc": "配合wkk手势"
   }
 }
