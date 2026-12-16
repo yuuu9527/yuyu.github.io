@@ -136,6 +136,23 @@ Author: zqbb
 Name: Hello 3Q
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
 
+Package: com.be-huge.floating-view
+Architecture: iphoneos-arm64e
+Version: 1.6.0-6.1
+Maintainer: be-huge
+Installed-Size: 3324
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.be-huge.floating-view_1.6.0-6.1_iphoneos-arm64e.deb
+Size: 728698
+MD5sum: 541cd02740a02943d939a4d9411ddd03
+SHA1: 6d85c189ad5fc5a192ba1496587502e8acf3ec7a
+SHA256: 868682546ae4afa782eac1578b0a106071aafb0b89513f5840427df81efd0af7
+SHA512: 2e1420430cf884c45f53ad8fba4ca8e1dba7c7e08268589383495745b88b657dabfffd3e7f5add994deb868976fe888fa16032f7fabe475ca0a3287adc874bb7
+Section: 插件
+Description: 分屏，不必太复杂，一切从简即可。
+Name: floatingView
+Author: be-huge
+
 Package: com.be-huge.insulation
 Architecture: iphoneos-arm64e
 Version: 0.1.38.1
