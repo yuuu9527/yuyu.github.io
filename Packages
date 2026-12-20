@@ -411,6 +411,23 @@ Name: Smoffice for 丝滑光标
 Author: wkk
 icon: https://huayuarc.github.io/icon/smoffice17.jpg
 
+Package: com.yu.fullscreentranslate
+Architecture: iphoneos-arm64e
+Version: 5.4.14-29
+Maintainer: 鱼教兽
+Installed-Size: 660
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.yu.fullscreentranslate_5.4.14-29_iphoneos-arm64e.deb
+Size: 54256
+MD5sum: dd3343b88462c2d6be3aa57b987a7dea
+SHA1: ec3bd522bda10fc405a106bcc11f1c6c9c574d74
+SHA256: 46af5b812091a37fc24725d98f724555b827548771c1b320286715e51d621ee6
+SHA512: 64a0a9214acc79b8e1169371080a3762507fb61163e422012fa84b03f16c4632c733aa2b27e8bc835fe543c419b0640dddf67b8ca41c044ef8a552eda5ecb4b7
+Section: 插件
+Description: 全屏OCR翻译：URL触发，译文原位显示，灰色半透明译文块与三键液态操作台；本地识字获许可后仅发送文字。
+Name: 全屏翻译
+Author: 鱼教兽
+
 Package: com.local.ios27statusbar
 Architecture: iphoneos-arm64e
 Version: 1.4.0~ios16native2
