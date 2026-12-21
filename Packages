@@ -226,6 +226,25 @@ Name: LibGcUniversal
 Author: MrGcGamer
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.ning.ios27controlcenter
+Architecture: iphoneos-arm64e
+Version: 2.0.23
+Maintainer: Ning
+Installed-Size: 10037
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), com.opa334.ccsupport
+Conflicts: com.dao.ccless, com.evgeniy558.controlcenter18, com.ning.controlcenter18
+Replaces: com.dao.ccless, com.evgeniy558.controlcenter18, com.ning.controlcenter18
+Filename: debs/com.ning.ios27controlcenter_2.0.23_iphoneos-arm64e_1.deb
+Size: 1507858
+MD5sum: df697d18fcd8e400bb098159472d241e
+SHA1: cb0669431f3f317d1fd6eac59b57dd29ddd2dd6b
+SHA256: 206908172b21547f03515bcac5547d209c8d605a43b638094f186f8839cb5d65
+SHA512: 26a57b1b120bd7a151e42bca5a09e173764dd7943e9d95092e69d78b2ab974172bcdcd740719adf7c45dad441282d6645e3d122e0e8974d5516bc15a49f946f9
+Section: 插件
+Description: 极简流畅版 iOS 27.3 液态玻璃控制中心：完整保留 2.0.15 SDF 液态玻璃边缘质感与光影，升级过渡期间双层顶底辉光、纯侧边暗轮廓与动态同步投影彻底消除音乐/滑块边缘闪烁与白条底黑边；同平面共享高斯模糊组、透明自动暂停抓屏与滚动防全树扫描大幅降发热并保持 120Hz 流畅；优化长按展开响应速度并移除专注模式月亮双层叠影。
+Name: iOS27控制中心
+Author: Ning
+
 Package: com.opa334.choicy
 Architecture: iphoneos-arm64e
 Version: 1.5.4
