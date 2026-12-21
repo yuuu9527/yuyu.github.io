@@ -18,5 +18,9 @@
   "com.yu.freezelens_5.3.4-10_iphoneos-arm64e.deb": {
     "name": "放大镜",
     "desc": "配合wkk手势"
+  },
+  "com.ning.ios27controlcenter_2.0.26_iphoneos-arm64e.deb": {
+    "name": "",
+    "desc": "16系统专用"
   }
 }
