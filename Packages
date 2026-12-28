@@ -372,6 +372,25 @@ Description: 全屏OCR翻译：URL触发，译文原位显示，灰色半透明�
 Name: 全屏翻译
 Author: 鱼教兽
 
+Package: flymefolder-next
+Architecture: iphoneos-arm64e
+Version: 2.9.55
+Maintainer: lijia
+Installed-Size: 1540
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
+Conflicts: com.dao.blurrybadges, org.thebigboss.blurrybadges, com.spicat.blurrybadges, com.ps.blurrybadges, com.hk.rootless.blurrybadges, com.wkk.tinge, com.p2kdev.tinge
+Replaces: com.dao.blurrybadges, org.thebigboss.blurrybadges, com.spicat.blurrybadges, com.ps.blurrybadges, com.hk.rootless.blurrybadges, com.wkk.tinge, com.p2kdev.tinge
+Filename: debs/flymefolder-next_2.9.55_iphoneos-arm64e.deb
+Size: 366606
+MD5sum: 08c9930bc5db0d5d332d6009515732b7
+SHA1: 2a5e87d0c79310bfa58325224b6d2e2b16482ae2
+SHA256: 54b4cc5df5d884950e88e254c7ee37173495db24c719ae30aca8c835827b7e22
+SHA512: cbae24997687b672b3adf6ac5f06e1367bcbe2f2ae5f84f1c7886c0aafc079061788faf067d732f11115dc552a4f230d0dc93a0cc486e3a948ae7220f9a266fc
+Section: 插件
+Description: 新一代 iOS 15–17 桌面大文件夹插件：大文件夹内嵌原生 SBIconView、整合 BlurryBadges 原生毛玻璃角标（支持 iOS 16 实时取色、连续互通角标与边框）、编辑态无极拖拽缩放与 120Hz 展开浮层。
+Name: 大文件夹
+Author: lijia
+
 Package: com.local.ios27statusbar
 Architecture: iphoneos-arm64e
 Version: 1.4.0~ios16native2
