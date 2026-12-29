@@ -407,6 +407,23 @@ Description: 模仿27系统状态栏（兼容 Single VPN Wi-Fi 变色） 信号�
 Name: iOS27状态栏
 Author: 半生年华&yaowell&Benja Guo
 
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64e
+Version: 2.5.1
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_2.5.1_iphoneos-arm64e.deb
+Size: 2600808
+MD5sum: 55273f0feb253b552d57daf38cc3eb69
+SHA1: 7231382c1dd5ed0876289b43cb4ad54b3942a461
+SHA256: 8c5b7b0173c6c34c9358139f5e28fef72dd8a599da70605d76e16fc4fc4eb8b6
+SHA512: e882657e732e57d724514493cb0cb820a22205cea0673d1ba424355562df50aca0866f224ff6547b4669e0ff0fa1172bacfb45c91010211db39b2903bc15994d
+Section: 插件
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Name: Sileo
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+
 Package: ru.domo.cocoatop64
 Architecture: iphoneos-arm64e
 Version: 2.2.4-2
