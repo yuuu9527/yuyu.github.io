@@ -9,7 +9,9 @@
       "name": "自用",
       "orig": "",
       "pkgs": [
-        "com.yu.fullscreentranslate"
+        "com.yu.fullscreentranslate",
+        "com.yu.freezelens",
+        "com.yu.stagepair"
       ]
     }
   ]
