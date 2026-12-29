@@ -338,6 +338,25 @@ Name: Smoffice for 丝滑光标
 Author: wkk
 icon: https://huayuarc.github.io/icon/smoffice17.jpg
 
+Package: com.ylr.flowvpn
+Architecture: iphoneos-arm64
+Version: 1.0.21
+Maintainer: FlowVPN
+Installed-Size: 612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.ylr.dlowvpn, local.flowvpn.roothide, com.snail.autovpn.global, com.snail.autovpn.rootless, com.snail.autovpn.roothide
+Replaces: com.ylr.dlowvpn, local.flowvpn.roothide
+Filename: debs/com.ylr.flowvpn_1.0.21_iphoneos-arm64.deb
+Size: 70470
+MD5sum: 76d26574286c8da9db52b17e5808935b
+SHA1: f66d7d845b8b1407287f233002b186e1a91f2ad8
+SHA256: 4e9caba9dd86c274c29307cbcb234c05e831890180285cfe748895bac87b9d31
+SHA512: 71ef184d704bfb8d7b7e253135addc4be8f5058108dd2e18759a4f86a1df697b38b7648417dff8b7dfe89022bc8b263002d5f6de7238eb4419af14ab7c811e96
+Section: 插件
+Description: VPN自己选择开与关，这个我是真爱了
+Name: FlowVPN
+Author: ylr
+
 Package: com.yu.freezelens
 Architecture: iphoneos-arm64e
 Version: 5.3.5-16
