@@ -1,3 +1,20 @@
+Package: com.yu.freezelens
+Architecture: iphoneos-arm64e
+Version: 5.3.5-16
+Maintainer: 鱼教兽
+Installed-Size: 636
+Depends: mobilesubstrate
+Filename: debs/com.yu.freezelens_5.3.5-16_iphoneos-arm64e.deb
+Size: 55816
+MD5sum: a7dd262bdf522dccc1cb96247739587e
+SHA1: e3f49a70b848562df5e4927ec8784833e082bb20
+SHA256: 8e366e335db5e0bd6d43fa6eb3c22d0e94b6bfc0d2b6463bf00e36700c740e27
+SHA512: 3289b2cdab3d56c7dcae7503600aededabe916c574d76501680d821317324eb2e6e6710a90bdb68db9662da28fd8d82b000229b927b94c71b6242f50c559992e
+Section: 自用
+Description: 配合wkk手势
+Name: 放大镜
+Author: 鱼教兽
+
 Package: com.yu.fullscreentranslate
 Architecture: iphoneos-arm64e
 Version: 5.4.14-29
@@ -13,6 +30,23 @@ SHA512: 64a0a9214acc79b8e1169371080a3762507fb61163e422012fa84b03f16c4632c733aa2b
 Section: 自用
 Description: 全屏OCR翻译：URL触发，译文原位显示，灰色半透明译文块与三键液态操作台；本地识字获许可后仅发送文字。
 Name: 全屏翻译
+Author: 鱼教兽
+
+Package: com.yu.stagepair
+Architecture: iphoneos-arm64e
+Version: 0.2.9-13
+Maintainer: 鱼教兽
+Installed-Size: 660
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy (>= 1.1.6-4)
+Filename: debs/com.yu.stagepair_0.2.9-13_iphoneos-arm64e.deb
+Size: 97844
+MD5sum: debf68d19fb6039edd94eaea68d316e1
+SHA1: b3748ef89875f4133566c006e167db354ff3fdd2
+SHA256: 6db900cfce46272787fc8d67e00a559de9bb18258957bc6fc647673927b9cbdb
+SHA512: 494e7e6212952bedcbff357ef30a66e476dceaaf58628feacf5a44456e2171bebf71a81e72c02e73a97616fea2caab8a92eccc03eb88300be4e1cac2d1f345e2
+Section: 自用
+Description: 快捷分屏面板
+Name: Nexus X
 Author: 鱼教兽
 
 Package: com.zegeyoudaoli.liquidass27
@@ -356,40 +390,6 @@ Section: 插件
 Description: VPN自己选择开与关，这个我是真爱了
 Name: FlowVPN
 Author: ylr
-
-Package: com.yu.freezelens
-Architecture: iphoneos-arm64e
-Version: 5.3.5-16
-Maintainer: 鱼教兽
-Installed-Size: 636
-Depends: mobilesubstrate
-Filename: debs/com.yu.freezelens_5.3.5-16_iphoneos-arm64e.deb
-Size: 55816
-MD5sum: a7dd262bdf522dccc1cb96247739587e
-SHA1: e3f49a70b848562df5e4927ec8784833e082bb20
-SHA256: 8e366e335db5e0bd6d43fa6eb3c22d0e94b6bfc0d2b6463bf00e36700c740e27
-SHA512: 3289b2cdab3d56c7dcae7503600aededabe916c574d76501680d821317324eb2e6e6710a90bdb68db9662da28fd8d82b000229b927b94c71b6242f50c559992e
-Section: 插件
-Description: 配合wkk手势
-Name: 放大镜
-Author: 鱼教兽
-
-Package: com.yu.stagepair
-Architecture: iphoneos-arm64e
-Version: 0.2.9-13
-Maintainer: 鱼教兽
-Installed-Size: 660
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy (>= 1.1.6-4)
-Filename: debs/com.yu.stagepair_0.2.9-13_iphoneos-arm64e.deb
-Size: 97844
-MD5sum: debf68d19fb6039edd94eaea68d316e1
-SHA1: b3748ef89875f4133566c006e167db354ff3fdd2
-SHA256: 6db900cfce46272787fc8d67e00a559de9bb18258957bc6fc647673927b9cbdb
-SHA512: 494e7e6212952bedcbff357ef30a66e476dceaaf58628feacf5a44456e2171bebf71a81e72c02e73a97616fea2caab8a92eccc03eb88300be4e1cac2d1f345e2
-Section: 插件
-Description: 快捷分屏面板
-Name: Nexus X
-Author: 鱼教兽
 
 Package: flymefolder-next
 Architecture: iphoneos-arm64e
