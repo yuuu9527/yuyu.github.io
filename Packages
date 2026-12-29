@@ -478,25 +478,6 @@ Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
 Name: cc播放器
 Author: 夜辰
 
-Package: com.binglanqjsy.deb
-Architecture: iphoneos-arm64e
-Version: 4.1.6-end
-Maintainer: 冰蓝
-Installed-Size: 2496
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/全局水印.deb
-Size: 289908
-MD5sum: 9e0c3a628b0dc41747d3eece259e4002
-SHA1: 566d72c0591de11cd1816d415c30fd5e6188a67f
-SHA256: 06cd825f04d6bc6f2da4d15a50ffa5f5c19a2cc308f1475d520df07857c66842
-SHA512: 0d2fa86e7ff670d0f89c90a04208042ba76f880ed1a6884e1919669a5b1123b55bbf91dde90611e8dd9fda754d39256387d79befa6d6c9b5adc00c529ee0806e
-Section: 插件
-Description: 添加全局水印相关功能，支持截图水印，录屏水印，套壳截图，套壳录屏。
-Name: 全局水印 Pro
-Author: 冰蓝
-icon: https://huayuarc.github.io/icon/IceBlue.png
-
 Package: com.binglan.dynamicfx
 Architecture: iphoneos-arm64e
 Version: 1.0.7
