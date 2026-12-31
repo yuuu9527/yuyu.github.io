@@ -34,16 +34,16 @@ Author: 鱼教兽
 
 Package: com.yu.stagepair
 Architecture: iphoneos-arm64e
-Version: 0.4.0-25
+Version: 0.5.0-26
 Maintainer: 鱼教兽
-Installed-Size: 724
+Installed-Size: 792
 Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy (>= 1.1.6-4)
-Filename: debs/com.yu.stagepair_0.4.0-25_iphoneos-arm64e.deb
-Size: 111852
-MD5sum: 999202efd82ed9397b9d642e735ab0be
-SHA1: e1e51593ec7eae1e38be79e05574cdcaaed4ebbf
-SHA256: ab80b5f178306781ff7be48eccc50b9e9490648ee7ab15615e7a3a5717345e05
-SHA512: b0035386fd69bf4e8b17f24ec6524aa47f03e9395f5a53170a63efff7eeda4d7e3b164c413c09ea8bc922966f3d13adc76a78dddbfa301ceee66ffd43631601b
+Filename: debs/com.yu.stagepair_0.5.0-26_iphoneos-arm64e.deb
+Size: 122376
+MD5sum: b246fbe0024b7654a07e30ee96c19632
+SHA1: c60d7c4a37918db618e83e3a2a2e260879277ec8
+SHA256: 3fad433b679dc6c55930e73f608d7f7d4726a9a4379af0d4ac220e9df5ac8fbf
+SHA512: ee65e55b9c41d4eed0a10ef4f913e7a2bf10ac917b2ad32724834cb9a0f29e3aa13405f97bdac3fa533f2eb7f7f2445c73bc87295e8b0b9701714c2cf0d06970
 Section: 自用
 Description: 快捷分屏面板
 Name: Nexus X
